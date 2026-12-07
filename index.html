@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="paper">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Reading Room</title>
+
+  <!-- Google Fonts: Newsreader (Editorial Serif) & Inter (Clean UI Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['Newsreader', 'Georgia', 'serif'],
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* ==========================================================================
+       Theme Design Tokens (Paper, Sepia, Night)
+       ========================================================================== */
+    :root,
+    [data-theme="paper"] {
+      --bg: #FAF8F5;
+      --surface: #FFFFFF;
+      --surface-subtle: #F3EFE8;
+      --ink: #22201E;
+      --ink-muted: #6E675F;
+      --border: #E8E3DA;
+      --accent: #8C4A27;
+      --accent-soft: rgba(140, 74, 39, 0.10);
+      --selection-bg: rgba(140, 74, 39, 0.18);
+    }
+
+    [data-theme="sepia"] {
+      --bg: #F3EAD8;
+      --surface: #F9F2E4;
+      --surface-subtle: #EAE0CA;
+      --ink: #382C21;
+      --ink-muted: #766452;
+      --border: #DFD2BA;
+      --accent: #7C4221;
+      --accent-soft: rgba(124, 66, 33, 0.12);
+      --selection-bg: rgba(124, 66, 33, 0.20);
+    }
+
+    [data-theme="night"] {
+      --bg: #161618;
+      --surface: #1E1E21;
+      --surface-subtle: #252529;
+      --ink: #DDD9D0;
+      --ink-muted: #938D85;
+      --border: #2A2A2E;
+      --accent: #D48A5E;
+      --accent-soft: rgba(212, 138, 94, 0.14);
+      --selection-bg: rgba(212, 138, 94, 0.26);
+    }
+
+    html {
+      background-color: var(--bg);
+      color: var(--ink);
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--ink);
+      transition: background-color 0.25s ease, color 0.25s ease;
+      overflow-x: hidden;
+    }
+
+    ::selection {
+      background-color: var(--selection-bg);
+    }
+
+    /* Theme-aware utility classes */
+    .bg-theme { background-color: var(--bg); }
+    .bg-surface { background-color: var(--surface); }
+    .bg-subtle { background-color: var(--surface-subtle); }
+    .text-ink { color: var(--ink); }
+    .text-muted { color: var(--ink-muted); }
+    .text-accent { color: var(--accent); }
+    .bg-accent { background-color: var(--accent); }
+    .bg-accent-soft { background-color: var(--accent-soft); }
+    .border-theme { border-color: var(--border); }
+
+    /* Reader Typography Presets */
+    .reader-prose {
+      max-width: 65ch;
+      line-height: 1.78;
+      font-family: 'Newsreader', Georgia, serif;
+      transition: font-size 0.2s ease;
+    }
+    .reader-prose p {
+      margin-bottom: 1.35em;
+    }
+    .reader-prose p:first-of-type::first-letter {
+      font-size: 2.8em;
+      float: left;
+      line-height: 0.85;
+      padding-right: 0.14em;
+      padding-top: 0.08em;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .font-size-sm { font-size: 1.05rem; }
+    .font-size-md { font-size: 1.2rem; }
+    .font-size-lg { font-size: 1.38rem; }
+
+    /* Smooth View Transitions */
+    .fade-in {
+      animation: fadeIn 0.22s ease-out forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb {
+      background: var(--border);
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="font-sans min-h-screen flex flex-col">
+
+  <!-- ======================================================================
+       READING PROGRESS BAR (Visible only in Reader View)
+       ====================================================================== -->
+  <div id="reading-progress-wrap" class="fixed top-0 left-0 right-0 h-[2px] z-50 hidden pointer-events-none">
+    <div id="reading-progress-bar" class="h-full bg-accent transition-all duration-75" style="width: 0%;"></div>
+  </div>
+
+  <!-- ======================================================================
+       MAIN NAVIGATION BAR (Hidden in Reader View)
+       ====================================================================== -->
+  <header id="main-header" class="sticky top-0 z-40 bg-theme/95 backdrop-blur-md border-b border-theme">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="flex items-center justify-between h-16 gap-3">
+        <!-- Brand -->
+        <button onclick="switchTab('desk')" class="flex items-center gap-2.5 text-left group focus:outline-none">
+          <span class="w-2.5 h-2.5 rounded-full bg-accent inline-block transition-transform group-hover:scale-110"></span>
+          <span class="font-serif text-xl sm:text-2xl font-medium tracking-tight text-ink">The Reading Room</span>
+        </button>
+
+        <!-- Right Controls -->
+        <div class="flex items-center gap-1.5 sm:gap-2">
+          <button onclick="surpriseMe()" title="Open a random unread piece"
+            class="px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium border border-theme text-ink hover:bg-subtle transition-colors flex items-center gap-1.5">
+            <svg class="w-3.5 h-3.5 text-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 12c0-1.232-.046-2.453-.138-3.662a4.006 4.006 0 00-3.7-3.7 48.678 48.678 0 00-7.324 0 4.006 4.006 0 00-3.7 3.7c-.017.22-.032.441-.046.662M19.5 12l3-3m-3 3l-3-3m-12 3c0 1.232.046 2.453.138 3.662a4.006 4.006 0 003.7 3.7 48.656 48.656 0 007.324 0 4.006 4.006 0 003.7-3.7c.017-.22.032-.441.046-.662M4.5 12l3 3m-3-3l-3 3" />
+            </svg>
+            <span class="hidden sm:inline">Surprise Me</span>
+          </button>
+
+          <button onclick="openAddModal()"
+            class="px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-accent text-white hover:opacity-90 transition-opacity flex items-center gap-1">
+            <span>+ Add Story</span>
+          </button>
+
+          <button onclick="cycleTheme()" id="theme-cycle-btn" title="Switch reading theme"
+            class="p-2 rounded-full border border-theme text-muted hover:text-ink hover:bg-subtle transition-colors" aria-label="Switch theme">
+            <!-- Icon injected by JS -->
+          </button>
+
+          <button onclick="openBackupModal()" title="Export or Import JSON backup"
+            class="p-2 rounded-full border border-theme text-muted hover:text-ink hover:bg-subtle transition-colors" aria-label="Backup JSON">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Primary Tabs -->
+      <nav class="flex items-center gap-6 -mb-px overflow-x-auto" aria-label="Main sections">
+        <button onclick="switchTab('desk')" id="tab-desk"
+          class="tab-btn py-3 text-sm font-medium border-b-2 transition-colors whitespace-nowrap flex items-center gap-2">
+          <span>Today's Desk</span>
+          <span id="count-desk" class="text-xs px-1.5 py-0.5 rounded-full bg-subtle text-muted">0</span>
+        </button>
+        <button onclick="switchTab('library')" id="tab-library"
+          class="tab-btn py-3 text-sm font-medium border-b-2 transition-colors whitespace-nowrap flex items-center gap-2">
+          <span>Library</span>
+          <span id="count-library" class="text-xs px-1.5 py-0.5 rounded-full bg-subtle text-muted">0</span>
+        </button>
+        <button onclick="switchTab('highlights')" id="tab-highlights"
+          class="tab-btn py-3 text-sm font-medium border-b-2 transition-colors whitespace-nowrap flex items-center gap-2">
+          <span>Highlights</span>
+          <span id="count-highlights" class="text-xs px-1.5 py-0.5 rounded-full bg-subtle text-muted">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ======================================================================
+       MAIN CONTENT SHELL (Today's Desk / Library / Highlights)
+       ====================================================================== -->
+  <main id="main-shell" class="flex-1 max-w-4xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-12 fade-in">
+
+    <!-- 1. TODAY'S DESK VIEW -->
+    <section id="view-desk" class="space-y-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-theme">
+        <div>
+          <p id="today-date" class="text-xs uppercase tracking-widest text-muted font-medium mb-1.5"></p>
+          <h1 class="font-serif text-3xl sm:text-4xl font-medium text-ink tracking-tight">Today's Desk</h1>
+        </div>
+        <span class="inline-flex items-center gap-1.5 self-start sm:self-auto px-3 py-1 rounded-full text-xs font-medium bg-accent-soft text-accent">
+          <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>
+          Daily Edition &bull; Sample Feed
+        </span>
+      </div>
+
+      <!-- Filter Pills -->
+      <div id="desk-filters" class="flex flex-wrap items-center gap-2"></div>
+
+      <!-- Article List -->
+      <div id="desk-list" class="divide-y divide-[var(--border)]"></div>
+    </section>
+
+    <!-- 2. LIBRARY VIEW -->
+    <section id="view-library" class="hidden space-y-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-theme">
+        <div>
+          <p class="text-xs uppercase tracking-widest text-muted font-medium mb-1.5">Permanent Anthology</p>
+          <h1 class="font-serif text-3xl sm:text-4xl font-medium text-ink tracking-tight">Your Library</h1>
+        </div>
+        <div class="relative w-full sm:w-64">
+          <input id="library-search" type="text" placeholder="Search title or author..."
+            oninput="renderLibrary()"
+            class="w-full pl-9 pr-3 py-2 text-sm rounded-full bg-surface border border-theme text-ink placeholder:text-muted focus:outline-none focus:border-[var(--accent)] transition-colors" />
+          <svg class="w-4 h-4 text-muted absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- Filter Pills -->
+      <div id="library-filters" class="flex flex-wrap items-center gap-2"></div>
+
+      <!-- Library List -->
+      <div id="library-list" class="divide-y divide-[var(--border)]"></div>
+    </section>
+
+    <!-- 3. HIGHLIGHTS VIEW (Commonplace Book) -->
+    <section id="view-highlights" class="hidden space-y-8">
+      <div class="pb-6 border-b border-theme">
+        <p class="text-xs uppercase tracking-widest text-muted font-medium mb-1.5">Commonplace Book</p>
+        <h1 class="font-serif text-3xl sm:text-4xl font-medium text-ink tracking-tight">Saved Highlights</h1>
+      </div>
+
+      <div id="highlights-list" class="space-y-6"></div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       DISTRACTION-FREE READER VIEW
+       ====================================================================== -->
+  <div id="reader-view" class="hidden min-h-screen flex flex-col fade-in">
+    <!-- Minimal Sticky Reader Header -->
+    <header class="sticky top-0 z-40 bg-theme/95 backdrop-blur-md border-b border-theme">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-2">
+        <button onclick="closeReader()"
+          class="flex items-center gap-1.5 text-sm font-medium text-muted hover:text-ink transition-colors py-1.5 pr-2">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
+          </svg>
+          <span>Back</span>
+        </button>
+
+        <div class="flex items-center gap-1.5 sm:gap-2">
+          <!-- Font Size Controls -->
+          <div class="flex items-center rounded-full border border-theme bg-surface overflow-hidden">
+            <button onclick="changeFontSize(-1)" title="Decrease font size"
+              class="px-2.5 py-1 text-xs font-medium text-muted hover:text-ink hover:bg-subtle transition-colors">A-</button>
+            <span class="w-px h-3.5 bg-[var(--border)]"></span>
+            <button onclick="changeFontSize(1)" title="Increase font size"
+              class="px-2.5 py-1 text-xs font-medium text-muted hover:text-ink hover:bg-subtle transition-colors">A+</button>
+          </div>
+
+          <!-- Theme Switcher Pills -->
+          <div class="hidden sm:flex items-center rounded-full border border-theme bg-surface p-0.5 gap-0.5">
+            <button onclick="setTheme('paper')" data-theme-pill="paper" class="px-2.5 py-1 rounded-full text-xs font-medium transition-colors">Paper</button>
+            <button onclick="setTheme('sepia')" data-theme-pill="sepia" class="px-2.5 py-1 rounded-full text-xs font-medium transition-colors">Sepia</button>
+            <button onclick="setTheme('night')" data-theme-pill="night" class="px-2.5 py-1 rounded-full text-xs font-medium transition-colors">Night</button>
+          </div>
+
+          <!-- Mobile Theme Cycle -->
+          <button onclick="cycleTheme()" class="sm:hidden p-2 rounded-full border border-theme text-muted hover:text-ink" title="Switch Theme">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" />
+            </svg>
+          </button>
+
+          <!-- Save to Library Toggle -->
+          <button id="reader-save-btn" onclick="toggleCurrentInLibrary()"
+            class="px-3 py-1.5 rounded-full text-xs font-medium border border-theme transition-colors flex items-center gap-1.5">
+          </button>
+
+          <!-- Mark as Read Toggle -->
+          <button id="reader-read-btn" onclick="toggleCurrentRead()"
+            class="px-3 py-1.5 rounded-full text-xs font-medium border border-theme transition-colors flex items-center gap-1.5">
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Reader Article Container -->
+    <article class="flex-1 w-full max-w-3xl mx-auto px-5 sm:px-8 pt-10 sm:pt-16 pb-24">
+      <header class="max-w-[65ch] mx-auto mb-10 sm:mb-14 pb-8 border-b border-theme">
+        <div class="flex flex-wrap items-center gap-2 text-xs uppercase tracking-widest text-accent font-medium mb-4">
+          <span id="reader-category"></span>
+          <span class="text-muted">&bull;</span>
+          <span id="reader-source" class="text-muted"></span>
+        </div>
+        <h1 id="reader-title" class="font-serif text-3xl sm:text-5xl font-medium text-ink leading-[1.15] tracking-tight mb-5"></h1>
+        <div class="flex flex-wrap items-center justify-between gap-3 text-sm text-muted">
+          <span id="reader-author" class="font-medium text-ink"></span>
+          <span id="reader-meta"></span>
+        </div>
+      </header>
+
+      <!-- Selectable Reading Body -->
+      <div id="reader-body" class="reader-prose mx-auto text-ink"></div>
+
+      <!-- Subtle Tip -->
+      <div class="max-w-[65ch] mx-auto mt-12 pt-6 border-t border-theme flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-xs text-muted italic">Tip: Select any passage above to save it to your Highlights.</p>
+        <div class="flex items-center gap-3">
+          <button onclick="closeReader()"
+            class="px-4 py-2 rounded-full text-sm font-medium border border-theme text-ink hover:bg-subtle transition-colors">
+            Back to Desk
+          </button>
+          <button onclick="openNextArticle()"
+            class="px-4 py-2 rounded-full text-sm font-medium bg-accent text-white hover:opacity-90 transition-opacity">
+            Next Story &rarr;
+          </button>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <!-- ======================================================================
+       FLOATING "SAVE HIGHLIGHT" PILL (Appears on text selection in Reader)
+       ====================================================================== -->
+  <button id="highlight-floating-btn" onmousedown="event.preventDefault()" onclick="openHighlightModal()"
+    class="hidden fixed z-50 px-3.5 py-1.5 rounded-full bg-accent text-white text-xs font-medium shadow-lg hover:opacity-95 transition-opacity flex items-center gap-1.5">
+    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L6.832 19.82a4.5 4.5 0 01-1.897 1.13l-2.685.8.8-2.685a4.5 4.5 0 011.13-1.897L16.863 4.487zm0 0L19.5 7.125" />
+    </svg>
+    <span>Save Highlight</span>
+  </button>
+
+  <!-- ======================================================================
+       MODAL: + ADD STORY
+       ====================================================================== -->
+  <div id="add-modal" class="hidden fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-surface border border-theme rounded-2xl max-w-xl w-full max-h-[90vh] overflow-y-auto shadow-2xl p-6 sm:p-8 fade-in">
+      <div class="flex items-center justify-between mb-6">
+        <h2 class="font-serif text-2xl font-medium text-ink">Add to Your Library</h2>
+        <button onclick="closeAddModal()" class="p-1.5 rounded-full text-muted hover:text-ink hover:bg-subtle">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <form id="add-story-form" onsubmit="handleAddStory(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-medium uppercase tracking-wider text-muted mb-1.5">Title *</label>
+          <input id="story-title" type="text" required placeholder="e.g., On the Pleasure of Quiet Mornings"
+            class="w-full px-3.5 py-2.5 rounded-xl bg-theme border border-theme text-ink text-sm focus:outline-none focus:border-[var(--accent)]" />
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-medium uppercase tracking-wider text-muted mb-1.5">Author *</label>
+            <input id="story-author" type="text" required placeholder="e.g., Clara Vance"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-theme border border-theme text-ink text-sm focus:outline-none focus:border-[var(--accent)]" />
+          </div>
+          <div>
+            <label class="block text-xs font-medium uppercase tracking-wider text-muted mb-1.5">Category</label>
+            <select id="story-category"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-theme border border-theme text-ink text-sm focus:outline-none focus:border-[var(--accent)]">
+              <option value="Short Fiction">Short Fiction</option>
+              <option value="Essay">Essay</option>
+              <option value="Notes">Notes</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-medium uppercase tracking-wider text-muted mb-1.5">Source / Publication (Optional)</label>
+          <input id="story-source" type="text" placeholder="e.g., Personal Collection, Literary Journal"
+            class="w-full px-3.5 py-2.5 rounded-xl bg-theme border border-theme text-ink text-sm focus:outline-none focus:border-[var(--accent)]" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-medium uppercase tracking-wider text-muted mb-1.5">Body Text *</label>
+          <textarea id="story-body" rows="7" required placeholder="Paste or write your story here. Separate paragraphs with a blank line."
+            class="w-full px-3.5 py-2.5 rounded-xl bg-theme border border-theme text-ink text-sm font-serif leading-relaxed focus:outline-none focus:border-[var(--accent)]"></textarea>
+        </div>
+
+        <div class="flex items-center justify-end gap-3 pt-2">
+          <button type="button" onclick="closeAddModal()"
+            class="px-4 py-2 rounded-full text-sm font-medium border border-theme text-muted hover:text-ink">Cancel</button>
+          <button type="submit"
+            class="px-5 py-2 rounded-full text-sm font-medium bg-accent text-white hover:opacity-90">Save to Library</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       MODAL: SAVE HIGHLIGHT
+       ====================================================================== -->
+  <div id="highlight-modal" class="hidden fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-surface border border-theme rounded-2xl max-w-lg w-full shadow-2xl p-6 sm:p-8 fade-in">
+      <h2 class="font-serif text-2xl font-medium text-ink mb-4">Save to Commonplace Book</h2>
+      <blockquote id="highlight-preview"
+        class="font-serif italic text-base text-ink pl-4 border-l-2 border-[var(--accent)] mb-5 max-h-40 overflow-y-auto leading-relaxed"></blockquote>
+      <div class="mb-5">
+        <label class="block text-xs font-medium uppercase tracking-wider text-muted mb-1.5">Add a note or reflection (Optional)</label>
+        <textarea id="highlight-note-input" rows="3" placeholder="Why did this passage stay with you?"
+          class="w-full px-3.5 py-2.5 rounded-xl bg-theme border border-theme text-ink text-sm focus:outline-none focus:border-[var(--accent)]"></textarea>
+      </div>
+      <div class="flex items-center justify-end gap-3">
+        <button onclick="closeHighlightModal()"
+          class="px-4 py-2 rounded-full text-sm font-medium border border-theme text-muted hover:text-ink">Cancel</button>
+        <button onclick="confirmSaveHighlight()"
+          class="px-5 py-2 rounded-full text-sm font-medium bg-accent text-white hover:opacity-90">Save Highlight</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       MODAL: BACKUP / JSON EXPORT & IMPORT
+       ====================================================================== -->
+  <div id="backup-modal" class="hidden fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-surface border border-theme rounded-2xl max-w-md w-full shadow-2xl p-6 sm:p-8 fade-in">
+      <div class="flex items-center justify-between mb-4">
+        <h2 class="font-serif text-2xl font-medium text-ink">Backup &amp; Portability</h2>
+        <button onclick="closeBackupModal()" class="p-1.5 rounded-full text-muted hover:text-ink hover:bg-subtle">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <p class="text-sm text-muted leading-relaxed mb-6">
+        Your personal Library, read history, and Highlights are stored locally in your browser. Export <code class="text-xs px-1.5 py-0.5 rounded bg-subtle text-ink">library.json</code> anytime to back up or commit to a static GitHub Pages repo.
+      </p>
+
+      <div class="space-y-3">
+        <button onclick="exportLibraryJSON()"
+          class="w-full py-2.5 px-4 rounded-xl bg-accent text-white text-sm font-medium hover:opacity-90 transition-opacity flex items-center justify-center gap-2">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" />
+          </svg>
+          <span>Download library.json</span>
+        </button>
+
+        <label class="w-full py-2.5 px-4 rounded-xl border border-theme text-ink text-sm font-medium hover:bg-subtle transition-colors flex items-center justify-center gap-2 cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5m-13.5-9L12 3m0 0l4.5 4.5M12 3v13.5" />
+          </svg>
+          <span>Import library.json</span>
+          <input type="file" accept=".json,application/json" onchange="importLibraryJSON(event)" class="hidden" />
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       TOAST NOTIFICATION
+       ====================================================================== -->
+  <div id="toast"
+    class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-full bg-ink text-theme text-xs sm:text-sm font-medium shadow-lg opacity-0 pointer-events-none transition-all duration-200"
+    style="background-color: var(--ink); color: var(--bg);">
+  </div>
+
+  <!-- ======================================================================
+       APPLICATION SCRIPT
+       ====================================================================== -->
+  <script>
+    /* ========================================================================
+       1. SEEDED CONTENT (Original Essays & Original Classic-Style Short Stories)
+       ======================================================================== */
+    const DAILY_FEED = [
+      {
+        id: 'feed-quiet-rooms',
+        title: 'The Architecture of Quiet Rooms',
+        author: 'Julian Mercer',
+        source: 'Aeon',
+        category: 'Essay',
+        origin: 'feed',
+        paragraphs: [
+          'Every room makes a quiet argument about how we ought to spend our attention. Walk into an airport terminal and the harsh overhead light, the low hum of announcements, and the glossy floors conspire to keep you slightly alert, slightly hurried, never quite settled. Step into an old municipal library, however, and your posture changes before you have even chosen a chair. Your voice drops half an octave. Your stride slows. The room has already instructed your nervous system to exhale.',
+          'For most of human history, spaces for deep thought were designed with an intuitive grasp of sensory boundaries. Monastic cloisters, study alcoves, and wood-paneled reading rooms shared a common vocabulary: warm, light-absorbing materials, a single clear view of the sky or a garden, and acoustic softness that muted the clatter of the street without creating the eerie vacuum of a soundproof booth. Silence, architects once understood, is not the total absence of sound—it is the absence of interruption.',
+          'Modern interiors often mistake minimalism for serenity. An open-plan office or a stark white apartment with glass walls looks calm in a photograph, yet in lived experience it can feel strangely exhausting. Without visual shelter—a corner, a bookshelf, a pool of warm lamp light—the eye has nowhere to rest, and the mind remains subtly on guard. We are creatures who think best when our backs are protected and our immediate horizon is small enough to feel intimate.',
+          'This is why a modest desk tucked beside a window often produces better thinking than a grand conference table. A quiet room does not require square footage or expense; it requires a boundary. Even a single armchair angled away from a television, paired with a small reading lamp and a coaster for tea, establishes a territory with its own unspoken rules. When you sit there, you are no longer available to the frantic tempo of the feed.',
+          'Perhaps the most generous thing we can build for ourselves in a noisy century is a deliberate threshold—a physical or digital room that asks nothing of us except our unhurried presence. When we design our surroundings to honor attention rather than harvest it, deep reading stops feeling like a discipline and begins to feel like coming home.'
+        ]
+      },
+      {
+        id: 'feed-marginalia',
+        title: 'Marginalia and the Afterlife of Books',
+        author: 'Elena Rostova',
+        source: 'The Public Domain Review',
+        category: 'Essay',
+        origin: 'feed',
+        paragraphs: [
+          'To open a secondhand book and find penciled notes in the margins is to stumble upon a conversation that began decades before you arrived. Sometimes it is nothing more than a neat vertical line beside a paragraph, or a single underlined phrase. Other times it is an exasperated question mark, a cross-reference to another volume, or a date jotted at the end of a chapter: "Finished on the train to Edinburgh, November 1974."',
+          'For centuries, readers did not treat books as untouchable museum artifacts; they treated them as workshops. Renaissance scholars kept wide margins specifically so that commentary could grow alongside the printed text like ivy along a stone wall. Samuel Taylor Coleridge was so prolific a margin-writer that friends gladly lent him their finest editions hoping he would return them enriched with his sprawling, brilliant annotations.',
+          'Writing in a book changes the posture of reading from passive reception to active dialogue. When you pause to underline a sentence or jot a brief reflection in the white space, you slow the eye down to the speed of understanding. You are no longer merely consuming paragraphs; you are testing them against your own memory and experience. A clean book belongs to the publisher, but a marked book belongs to the reader.',
+          'In our era of ephemeral screens, the commonplace book—a personal notebook of copied passages and reflections—is quietly returning. Whether kept in ink on cotton paper or saved in a private digital drawer, collecting the sentences that arrest us creates an unintended autobiography. Read back through five years of your own highlights, and you will see the exact contours of what you were wrestling with, what consoled you, and what quietly changed your mind.',
+          'Books outlive us, and marginalia is the gentle proof that we were here, paying attention. It reminds us that reading is never entirely solitary: every great passage is a meeting place where strangers across centuries lean over the same page and nod in recognition.'
+        ]
+      },
+      {
+        id: 'feed-short-walk',
+        title: 'The Art of the Short Walk After Dinner',
+        author: 'Thomas Lindholm',
+        source: 'Longreads',
+        category: 'Essay',
+        origin: 'feed',
+        paragraphs: [
+          'There is a particular hour in the evening when the day loosens its grip. The dishes are rinsed, the lamp in the hallway is lit, and the street outside has shifted from the purposeful rush of commuters to the slower rhythm of neighbors walking dogs and windows glowing amber against the dusk. It is the ideal moment for a twenty-minute walk with no destination at all.',
+          'Unlike a morning jog or a midday errand, the post-dinner walk has no ambition. You are not trying to optimize your heart rate or beat a traffic light. You step out simply to let the day settle. Physiologists will tell you that gentle movement after a meal steadies the body, yet the deeper benefit is mental: the small, knotted problems that felt urgent at four in the afternoon tend to untangle themselves by the second street corner.',
+          'At dusk, ordinary neighborhoods become quietly theatrical. You notice things invisible at noon—the scent of wet cedar after rain, the faint clink of silverware through a half-open kitchen window, the way a single yellow streetlight turns an ordinary sycamore tree into a stage set. Walking at this hour restores a sense of scale. Whatever occupied your desk all day shrinks to its proper size beneath an evening sky.',
+          'I have come to think of the evening walk as a punctuation mark between work and rest. Without it, the hours blur together into one continuous indoor glow. With it, the day acquires a clean closing sentence. You return to your front door with cool air on your coat, a quieter mind, and the pleasant certainty that there is nothing left to do tonight except read a few pages before sleep.'
+        ]
+      },
+      {
+        id: 'feed-unreliable-narrators',
+        title: 'Why We Keep Returning to Unreliable Narrators',
+        author: 'Miriam Okafor',
+        source: 'The Paris Review',
+        category: 'Essay',
+        origin: 'feed',
+        paragraphs: [
+          'Every reader knows the electric moment when a narrator says something slightly too insistent—a protestation of innocence offered unprompted, a convenient gap in memory, a detail that contradicts what they claimed three pages earlier. Suddenly, the floor beneath the story tilts. You are no longer simply being told what happened; you are being invited to read between the lines of a human defense mechanism.',
+          'Unreliable narration endures in literature not because it is a clever parlor trick, but because it mirrors the way we actually experience truth. In real life, no one delivers an omniscient summary of their own motives. We edit our histories, soften our vanities, and remember our best intentions rather than our sharpest words. A narrator who cannot quite see themselves clearly feels startlingly recognizable.',
+          'When a writer hands the microphone to a flawed witness, the reader becomes a quiet collaborator. You begin to notice the small tremors in the prose: the way a butler describes a devastating personal loss in the stiff language of household duty, or the way a jealous host insists that his guest looked "remarkably unwell." The emotional power of the story lives in the gap between what the narrator says and what the reader gently perceives.',
+          'Ultimately, unreliable narrators teach us a form of literary empathy. They ask us to hold two truths at once: that a person can be self-deceiving, and yet deeply, heartbreakingly human. Long after we close the book, we are left with a humbling question—not only about the character on the page, but about the stories we quietly narrate to ourselves.'
+        ]
+      }
+    ];
+
+    const INITIAL_LIBRARY = [
+      {
+        id: 'lib-clockmakers-ledger',
+        title: 'The Clockmaker’s Ledger',
+        author: 'Arthur Pendelton',
+        source: 'Classic Short Fiction',
+        category: 'Short Fiction',
+        origin: 'curated',
+        paragraphs: [
+          'For forty years, Henrik maintained the tall brass regulator that stood in the vestibule of the railway station, winding it every Thursday morning with a key he kept on a braided cord inside his coat. The stationmaster joked that the trains ran by Henrik’s pocket watch rather than the timetable, and Henrik, who disliked exaggeration, merely adjusted his spectacles and checked the pendulum’s arc.',
+          'In the narrow room behind his shop, he kept a leather-bound ledger. Most customers assumed it held accounts of mainsprings ordered and escapements repaired. In truth, only the left-hand pages recorded horology. On the right-hand pages, in tiny, slanted ink, Henrik wrote down the exact minute a customer had paused while handing over a broken watch—and what they had said while waiting for his receipt.',
+          '"Tuesday, 9:14," read one entry. "Woman in a green wool coat. Her grandfather’s silver hunter, stopped at quarter past six. She said, ‘I don’t mind if it runs a little slow, so long as I can hear it on the nightstand.’" Another, dated three winters later: "Thursday, 4:40. Young clerk, brass wristwatch cracked across the glass. Said he was catching the evening ferry to start over."',
+          'When Henrik finally retired and turned the key in the shop door for the last time, he left the tools neatly oiled on the workbench for his apprentice, but he carried the ledger home beneath his arm. That evening, sitting beside the quiet hearth while the rain tapped lightly against the glass, he opened it at random. The clocks had all been returned to their owners, ticking away in distant kitchens and coat pockets, yet here in his lap remained the quiet pulse of a hundred ordinary lives—kept faithfully, to the minute.'
+        ]
+      },
+      {
+        id: 'lib-glass-conservatory',
+        title: 'The Glass Conservatory',
+        author: 'Beatrice Hale',
+        source: 'Classic Short Fiction',
+        category: 'Short Fiction',
+        origin: 'curated',
+        paragraphs: [
+          'At the far end of Aunt Clara’s garden stood a small Victorian conservatory whose iron ribs had been painted pale sage so long ago that the color had softened into the shade of lichen. Inside, the air was always ten degrees warmer than the lawn, smelling faintly of damp terracotta, crushed geranium leaves, and rain-warmed glass.',
+          'As children, we were told never to slam the latch, because a sharp vibration might shake loose one of the older panes. Consequently, entering the conservatory required a kind of ceremony. You turned the brass handle slowly, stepped across the brick threshold, and closed the door behind you until it clicked softly into place. At once, the wind in the elm trees became a distant murmur.',
+          'Aunt Clara spent an hour there every afternoon with a stoneware teapot and a stack of library books. She never gardened with urgency; she pruned a dry leaf here, misted a fern there, and spent the rest of the time reading in a wicker chair while the light slanted through the glass roof in long, dusty ribbons.',
+          'Years later, long after the house was sold and I had moved to a city of concrete and glass towers, I realized that whenever I needed to think clearly, my mind quietly rebuilt that small room. I could still hear the gentle click of the brass latch, still feel the sudden stillness of the warm air—a reminder that sanctuary is rarely grand, and almost always built from patience and light.'
+        ]
+      },
+      {
+        id: 'lib-letter-from-valen',
+        title: 'The Rain at Valen',
+        author: 'Soren Lindqvist',
+        source: 'Classic Short Fiction',
+        category: 'Short Fiction',
+        origin: 'curated',
+        paragraphs: [
+          'The ferry from the mainland was delayed by fog, so I took a room at the small inn above the harbor at Valen and waited for the weather to clear. From my window, the fishing boats rocked gently against their ropes like sleeping birds, their masts drawing slow arcs against the pale gray sky.',
+          'Downstairs in the parlor, a fire of driftwood snapped in the grate. Only one other traveler was there—an elderly botanist drying a canvas satchel by the hearth. We did not speak for the first half hour, content to share the warmth and the steady drumming of rain against the shutters. When the innkeeper brought two mugs of hot cider, the botanist looked up and remarked that fog was the finest gift a traveler could receive.',
+          '"When the schedule breaks," he said mildly, "you finally get to see the place you were only passing through." He opened his notebook and showed me a delicate pencil sketch of a coastal moss he had found along the sea wall that morning—something he would have missed entirely had the noon boat departed on time.',
+          'By morning the sky had washed clean to a brilliant, cold blue, and the ferry’s horn sounded across the bay. As I walked down the wet stone steps toward the pier, I found myself strangely reluctant to leave. The delay had cost me an afternoon, yet it had given me back a quietness I did not realize I had misplaced.'
+        ]
+      }
+    ];
+
+    const INITIAL_HIGHLIGHTS = [
+      {
+        id: 'hl-seed-1',
+        articleId: 'lib-clockmakers-ledger',
+        articleTitle: 'The Clockmaker’s Ledger',
+        articleAuthor: 'Arthur Pendelton',
+        quote: 'The clocks had all been returned to their owners, ticking away in distant kitchens and coat pockets, yet here in his lap remained the quiet pulse of a hundred ordinary lives—kept faithfully, to the minute.',
+        note: 'A lovely reminder that the small, attentive records we keep often outlast the practical tasks themselves.',
+        createdAt: new Date().toISOString()
+      }
+    ];
+
+    /* ========================================================================
+       2. STATE MANAGEMENT & PERSISTENCE
+       ======================================================================== */
+    const STORAGE_KEY = 'reading_room_state_v1';
+    const FONT_SIZES = ['sm', 'md', 'lg'];
+    const THEMES = ['paper', 'sepia', 'night'];
+
+    let state = {
+      theme: 'paper',
+      fontSize: 'md',
+      readIds: [],
+      library: [],
+      highlights: []
+    };
+
+    let ui = {
+      activeTab: 'desk',
+      deskFilter: 'All',
+      libraryFilter: 'All',
+      currentArticleId: null,
+      pendingQuote: ''
+    };
+
+    /**
+     * Load persisted state from localStorage with graceful fallback.
+     */
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          state.theme = THEMES.includes(parsed.theme) ? parsed.theme : 'paper';
+          state.fontSize = FONT_SIZES.includes(parsed.fontSize) ? parsed.fontSize : 'md';
+          state.readIds = Array.isArray(parsed.readIds) ? parsed.readIds : [];
+          state.library = Array.isArray(parsed.library) ? parsed.library : [...INITIAL_LIBRARY];
+          state.highlights = Array.isArray(parsed.highlights) ? parsed.highlights : [...INITIAL_HIGHLIGHTS];
+        } else {
+          state.library = [...INITIAL_LIBRARY];
+          state.highlights = [...INITIAL_HIGHLIGHTS];
+          saveState();
+        }
+      } catch (err) {
+        console.error('Failed to load state:', err);
+        state.library = [...INITIAL_LIBRARY];
+        state.highlights = [...INITIAL_HIGHLIGHTS];
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (err) {
+        console.error('Failed to save state:', err);
+      }
+    }
+
+    /* ========================================================================
+       3. HELPERS
+       ======================================================================== */
+    function estimateReadTime(paragraphs) {
+      const words = paragraphs.join(' ').trim().split(/\s+/).filter(Boolean).length;
+      const mins = Math.max(1, Math.round(words / 230));
+      return `${mins} min read`;
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function getAllArticles() {
+      // Combine Daily Feed + Library (deduplicated by ID)
+      const map = new Map();
+      DAILY_FEED.forEach(a => map.set(a.id, a));
+      state.library.forEach(a => map.set(a.id, a));
+      return Array.from(map.values());
+    }
+
+    function findArticleById(id) {
+      return state.library.find(a => a.id === id) || DAILY_FEED.find(a => a.id === id) || null;
+    }
+
+    function isInLibrary(id) {
+      return state.library.some(a => a.id === id);
+    }
+
+    function isRead(id) {
+      return state.readIds.includes(id);
+    }
+
+    let toastTimer = null;
+    function showToast(message) {
+      const el = document.getElementById('toast');
+      el.textContent = message;
+      el.classList.remove('opacity-0', 'pointer-events-none');
+      el.classList.add('opacity-100');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.classList.remove('opacity-100');
+        el.classList.add('opacity-0', 'pointer-events-none');
+      }, 2400);
+    }
+
+    /* ========================================================================
+       4. THEME & FONT SIZE CONTROLS
+       ======================================================================== */
+    function setTheme(theme) {
+      if (!THEMES.includes(theme)) return;
+      state.theme = theme;
+      document.documentElement.setAttribute('data-theme', theme);
+      saveState();
+      updateThemeUI();
+    }
+
+    function cycleTheme() {
+      const idx = THEMES.indexOf(state.theme);
+      const next = THEMES[(idx + 1) % THEMES.length];
+      setTheme(next);
+      showToast(`Theme: ${next.charAt(0).toUpperCase() + next.slice(1)}`);
+    }
+
+    function updateThemeUI() {
+      const btn = document.getElementById('theme-cycle-btn');
+      if (state.theme === 'night') {
+        btn.innerHTML = `<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z"/></svg>`;
+      } else if (state.theme === 'sepia') {
+        btn.innerHTML = `<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/></svg>`;
+      } else {
+        btn.innerHTML = `<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z"/></svg>`;
+      }
+
+      document.querySelectorAll('[data-theme-pill]').forEach(pill => {
+        const active = pill.getAttribute('data-theme-pill') === state.theme;
+        pill.className = active
+          ? 'px-2.5 py-1 rounded-full text-xs font-medium bg-accent text-white transition-colors'
+          : 'px-2.5 py-1 rounded-full text-xs font-medium text-muted hover:text-ink transition-colors';
+      });
+    }
+
+    function changeFontSize(delta) {
+      const idx = FONT_SIZES.indexOf(state.fontSize);
+      const nextIdx = Math.max(0, Math.min(FONT_SIZES.length - 1, idx + delta));
+      state.fontSize = FONT_SIZES[nextIdx];
+      saveState();
+      applyFontSize();
+    }
+
+    function applyFontSize() {
+      const body = document.getElementById('reader-body');
+      body.classList.remove('font-size-sm', 'font-size-md', 'font-size-lg');
+      body.classList.add(`font-size-${state.fontSize}`);
+    }
+
+    /* ========================================================================
+       5. NAVIGATION & RENDERING
+       ======================================================================== */
+    function switchTab(tab) {
+      ui.activeTab = tab;
+      ['desk', 'library', 'highlights'].forEach(t => {
+        document.getElementById(`view-${t}`).classList.toggle('hidden', t !== tab);
+        const btn = document.getElementById(`tab-${t}`);
+        if (t === tab) {
+          btn.classList.add('border-[var(--accent)]', 'text-ink');
+          btn.classList.remove('border-transparent', 'text-muted');
+        } else {
+          btn.classList.remove('border-[var(--accent)]', 'text-ink');
+          btn.classList.add('border-transparent', 'text-muted');
+        }
+      });
+      renderAll();
+    }
+
+    function updateCounts() {
+      document.getElementById('count-desk').textContent = DAILY_FEED.length;
+      document.getElementById('count-library').textContent = state.library.length;
+      document.getElementById('count-highlights').textContent = state.highlights.length;
+    }
+
+    function renderFilterPills(containerId, options, activeOption, onSelect) {
+      const container = document.getElementById(containerId);
+      container.innerHTML = options.map(opt => {
+        const active = opt === activeOption;
+        return `<button onclick="${onSelect}('${opt}')"
+          class="px-3.5 py-1.5 rounded-full text-xs font-medium transition-colors ${
+            active
+              ? 'bg-accent text-white'
+              : 'bg-surface border border-theme text-muted hover:text-ink hover:bg-subtle'
+          }">${opt}</button>`;
+      }).join('');
+    }
+
+    function setDeskFilter(opt) {
+      ui.deskFilter = opt;
+      renderDesk();
+    }
+
+    function setLibraryFilter(opt) {
+      ui.libraryFilter = opt;
+      renderLibrary();
+    }
+
+    function renderArticleRow(article, context) {
+      const read = isRead(article.id);
+      const saved = isInLibrary(article.id);
+      const readTime = estimateReadTime(article.paragraphs);
+      const excerpt = article.paragraphs[0] ? article.paragraphs[0].slice(0, 155) + '…' : '';
+
+      return `
+        <article class="py-6 sm:py-7 group flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+          <div class="flex-1 min-w-0 cursor-pointer" onclick="openReader('${article.id}')">
+            <div class="flex flex-wrap items-center gap-2 text-xs text-muted mb-2">
+              <span class="uppercase tracking-wider font-medium text-accent">${escapeHtml(article.category)}</span>
+              <span>&bull;</span>
+              <span>${escapeHtml(article.source || 'Personal Anthology')}</span>
+              <span>&bull;</span>
+              <span>${readTime}</span>
+              ${read ? `<span class="inline-flex items-center gap-1 text-emerald-700 dark:text-emerald-400 font-medium ml-1">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+                Read
+              </span>` : ''}
+            </div>
+            <h2 class="font-serif text-xl sm:text-2xl font-medium text-ink group-hover:text-accent transition-colors leading-snug mb-1.5">
+              ${escapeHtml(article.title)}
+            </h2>
+            <p class="text-sm text-muted leading-relaxed line-clamp-2 mb-2">${escapeHtml(excerpt)}</p>
+            <p class="text-xs font-medium text-ink/80">By ${escapeHtml(article.author)}</p>
+          </div>
+
+          <div class="flex sm:flex-col items-center sm:items-end gap-2 shrink-0 pt-1">
+            ${context === 'desk' ? `
+              <button onclick="toggleLibraryItem('${article.id}')"
+                class="px-3 py-1.5 rounded-full text-xs font-medium border transition-colors flex items-center gap-1.5 ${
+                  saved
+                    ? 'border-[var(--accent)] bg-accent-soft text-accent'
+                    : 'border-theme text-muted hover:text-ink hover:bg-subtle'
+                }">
+                <svg class="w-3.5 h-3.5" fill="${saved ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.593 3.322c1.1.128 1.907 1.077 1.907 2.185V21L12 17.25 4.5 21V5.507c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0111.186 0z" />
+                </svg>
+                <span>${saved ? 'In Library' : 'Save'}</span>
+              </button>
+            ` : `
+              <button onclick="removeFromLibrary('${article.id}')" title="Remove from Library"
+                class="px-3 py-1.5 rounded-full text-xs font-medium border border-theme text-muted hover:text-red-600 hover:border-red-300 transition-colors">
+                Remove
+              </button>
+            `}
+          </div>
+        </article>
+      `;
+    }
+
+    function renderDesk() {
+      renderFilterPills('desk-filters', ['All', 'Essays', 'Short Fiction', 'Unread'], ui.deskFilter, 'setDeskFilter');
+      const items = DAILY_FEED.filter(a => {
+        if (ui.deskFilter === 'Essays') return a.category === 'Essay';
+        if (ui.deskFilter === 'Short Fiction') return a.category === 'Short Fiction';
+        if (ui.deskFilter === 'Unread') return !isRead(a.id);
+        return true;
+      });
+
+      const list = document.getElementById('desk-list');
+      if (!items.length) {
+        list.innerHTML = `<div class="py-16 text-center text-muted text-sm">No pieces match this filter right now.</div>`;
+        return;
+      }
+      list.innerHTML = items.map(a => renderArticleRow(a, 'desk')).join('');
+    }
+
+    function renderLibrary() {
+      renderFilterPills('library-filters', ['All', 'Short Fiction', 'Essays', 'Saved from Feed', 'Unread'], ui.libraryFilter, 'setLibraryFilter');
+      const query = (document.getElementById('library-search').value || '').trim().toLowerCase();
+
+      const items = state.library.filter(a => {
+        if (ui.libraryFilter === 'Short Fiction' && a.category !== 'Short Fiction') return false;
+        if (ui.libraryFilter === 'Essays' && a.category !== 'Essay') return false;
+        if (ui.libraryFilter === 'Saved from Feed' && a.origin !== 'feed') return false;
+        if (ui.libraryFilter === 'Unread' && isRead(a.id)) return false;
+        if (query && !a.title.toLowerCase().includes(query) && !a.author.toLowerCase().includes(query)) return false;
+        return true;
+      });
+
+      const list = document.getElementById('library-list');
+      if (!items.length) {
+        list.innerHTML = `<div class="py-16 text-center text-muted text-sm">Your library is empty for this filter. Save an essay from Today's Desk or click <strong>+ Add Story</strong>.</div>`;
+        return;
+      }
+      list.innerHTML = items.map(a => renderArticleRow(a, 'library')).join('');
+    }
+
+    function renderHighlights() {
+      const list = document.getElementById('highlights-list');
+      if (!state.highlights.length) {
+        list.innerHTML = `
+          <div class="py-16 px-6 text-center rounded-2xl border border-dashed border-theme bg-surface/50">
+            <p class="font-serif text-xl text-ink mb-2">Your Commonplace Book is quiet</p>
+            <p class="text-sm text-muted max-w-md mx-auto leading-relaxed">
+              Open any essay or short story and select a passage with your cursor or finger to save a highlight and reflection here.
+            </p>
+          </div>`;
+        return;
+      }
+
+      list.innerHTML = state.highlights.map(hl => `
+        <div class="p-6 sm:p-8 rounded-2xl bg-surface border border-theme space-y-4">
+          <blockquote class="font-serif text-lg sm:text-xl leading-relaxed text-ink pl-4 border-l-2 border-[var(--accent)]">
+            “${escapeHtml(hl.quote)}”
+          </blockquote>
+
+          <div>
+            <textarea
+              onblur="updateHighlightNote('${hl.id}', this.value)"
+              placeholder="Add a personal reflection..."
+              rows="2"
+              class="w-full text-sm text-muted bg-transparent border border-transparent hover:border-theme focus:border-[var(--accent)] focus:bg-theme rounded-lg p-2 -ml-2 focus:outline-none transition-colors resize-none"
+            >${escapeHtml(hl.note || '')}</textarea>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-theme text-xs">
+            <button onclick="openReader('${hl.articleId}')" class="text-left hover:text-accent transition-colors">
+              <span class="font-medium text-ink">${escapeHtml(hl.articleTitle)}</span>
+              <span class="text-muted"> &mdash; ${escapeHtml(hl.articleAuthor)}</span>
+            </button>
+            <button onclick="deleteHighlight('${hl.id}')" class="text-muted hover:text-red-600 transition-colors">
+              Delete
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderAll() {
+      updateCounts();
+      renderDesk();
+      renderLibrary();
+      renderHighlights();
+    }
+
+    /* ========================================================================
+       6. LIBRARY & READ ACTIONS
+       ======================================================================== */
+    function toggleLibraryItem(id) {
+      const exists = isInLibrary(id);
+      if (exists) {
+        state.library = state.library.filter(a => a.id !== id);
+        showToast('Removed from Library');
+      } else {
+        const article = findArticleById(id);
+        if (article) {
+          state.library.unshift({ ...article });
+          showToast('Saved to Library');
+        }
+      }
+      saveState();
+      renderAll();
+      if (ui.currentArticleId === id) updateReaderButtons();
+    }
+
+    function removeFromLibrary(id) {
+      state.library = state.library.filter(a => a.id !== id);
+      saveState();
+      renderAll();
+      showToast('Removed from Library');
+    }
+
+    function toggleRead(id) {
+      if (isRead(id)) {
+        state.readIds = state.readIds.filter(r => r !== id);
+        showToast('Marked as unread');
+      } else {
+        state.readIds.push(id);
+        showToast('Marked as read');
+      }
+      saveState();
+      renderAll();
+      if (ui.currentArticleId === id) updateReaderButtons();
+    }
+
+    function surpriseMe() {
+      const all = getAllArticles();
+      const unread = all.filter(a => !isRead(a.id));
+      const pool = unread.length ? unread : all;
+      if (!pool.length) return;
+      const pick = pool[Math.floor(Math.random() * pool.length)];
+      openReader(pick.id);
+    }
+
+    /* ========================================================================
+       7. DISTRACTION-FREE READER VIEW
+       ======================================================================== */
+    function openReader(id) {
+      const article = findArticleById(id);
+      if (!article) {
+        showToast('Story not found');
+        return;
+      }
+      ui.currentArticleId = id;
+
+      document.getElementById('reader-category').textContent = article.category;
+      document.getElementById('reader-source').textContent = article.source || 'Personal Anthology';
+      document.getElementById('reader-title').textContent = article.title;
+      document.getElementById('reader-author').textContent = `By ${article.author}`;
+      document.getElementById('reader-meta').textContent = estimateReadTime(article.paragraphs);
+
+      const body = document.getElementById('reader-body');
+      body.innerHTML = article.paragraphs.map(p => `<p>${escapeHtml(p)}</p>`).join('');
+      applyFontSize();
+      updateReaderButtons();
+
+      document.getElementById('main-header').classList.add('hidden');
+      document.getElementById('main-shell').classList.add('hidden');
+      document.getElementById('reader-view').classList.remove('hidden');
+      document.getElementById('reading-progress-wrap').classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      updateReadingProgress();
+    }
+
+    function closeReader() {
+      ui.currentArticleId = null;
+      hideFloatingHighlightBtn();
+      document.getElementById('reader-view').classList.add('hidden');
+      document.getElementById('reading-progress-wrap').classList.add('hidden');
+      document.getElementById('main-header').classList.remove('hidden');
+      document.getElementById('main-shell').classList.remove('hidden');
+      renderAll();
+    }
+
+    function updateReaderButtons() {
+      const id = ui.currentArticleId;
+      if (!id) return;
+      const saved = isInLibrary(id);
+      const read = isRead(id);
+
+      const saveBtn = document.getElementById('reader-save-btn');
+      saveBtn.className = `px-3 py-1.5 rounded-full text-xs font-medium border transition-colors flex items-center gap-1.5 ${
+        saved ? 'border-[var(--accent)] bg-accent-soft text-accent' : 'border-theme text-muted hover:text-ink'
+      }`;
+      saveBtn.innerHTML = `<span>${saved ? 'Saved' : 'Save'}</span>`;
+
+      const readBtn = document.getElementById('reader-read-btn');
+      readBtn.className = `px-3 py-1.5 rounded-full text-xs font-medium border transition-colors flex items-center gap-1.5 ${
+        read ? 'border-emerald-600/40 bg-emerald-500/10 text-emerald-700 dark:text-emerald-400' : 'border-theme text-muted hover:text-ink'
+      }`;
+      readBtn.innerHTML = `<span>${read ? '✓ Read' : 'Mark Read'}</span>`;
+    }
+
+    function toggleCurrentInLibrary() {
+      if (ui.currentArticleId) toggleLibraryItem(ui.currentArticleId);
+    }
+
+    function toggleCurrentRead() {
+      if (ui.currentArticleId) toggleRead(ui.currentArticleId);
+    }
+
+    function openNextArticle() {
+      const all = getAllArticles();
+      const idx = all.findIndex(a => a.id === ui.currentArticleId);
+      const next = all[(idx + 1) % all.length];
+      if (next) openReader(next.id);
+    }
+
+    function updateReadingProgress() {
+      if (!ui.currentArticleId) return;
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+      document.getElementById('reading-progress-bar').style.width = `${pct}%`;
+    }
+
+    window.addEventListener('scroll', updateReadingProgress, { passive: true });
+
+    /* ========================================================================
+       8. TEXT SELECTION HIGHLIGHTING
+       ======================================================================== */
+    function hideFloatingHighlightBtn() {
+      document.getElementById('highlight-floating-btn').classList.add('hidden');
+    }
+
+    function handleTextSelection() {
+      if (!ui.currentArticleId) return;
+      const selection = window.getSelection();
+      if (!selection || selection.isCollapsed) {
+        hideFloatingHighlightBtn();
+        return;
+      }
+
+      const text = selection.toString().trim();
+      const readerBody = document.getElementById('reader-body');
+      if (text.length < 6 || !readerBody.contains(selection.anchorNode)) {
+        hideFloatingHighlightBtn();
+        return;
+      }
+
+      ui.pendingQuote = text;
+      const range = selection.getRangeAt(0);
+      const rect = range.getBoundingClientRect();
+      const btn = document.getElementById('highlight-floating-btn');
+      btn.classList.remove('hidden');
+
+      const top = Math.max(12, rect.top - 44);
+      const left = Math.min(window.innerWidth - 150, Math.max(12, rect.left + rect.width / 2 - 65));
+      btn.style.top = `${top}px`;
+      btn.style.left = `${left}px`;
+    }
+
+    document.addEventListener('mouseup', () => setTimeout(handleTextSelection, 10));
+    document.addEventListener('touchend', () => setTimeout(handleTextSelection, 50));
+
+    function openHighlightModal() {
+      if (!ui.pendingQuote) return;
+      hideFloatingHighlightBtn();
+      document.getElementById('highlight-preview').textContent = `“${ui.pendingQuote}”`;
+      document.getElementById('highlight-note-input').value = '';
+      document.getElementById('highlight-modal').classList.remove('hidden');
+    }
+
+    function closeHighlightModal() {
+      document.getElementById('highlight-modal').classList.add('hidden');
+      window.getSelection().removeAllRanges();
+    }
+
+    function confirmSaveHighlight() {
+      const article = findArticleById(ui.currentArticleId);
+      if (!article || !ui.pendingQuote) return;
+
+      const note = document.getElementById('highlight-note-input').value.trim();
+      state.highlights.unshift({
+        id: 'hl-' + Date.now(),
+        articleId: article.id,
+        articleTitle: article.title,
+        articleAuthor: article.author,
+        quote: ui.pendingQuote,
+        note,
+        createdAt: new Date().toISOString()
+      });
+
+      saveState();
+      updateCounts();
+      closeHighlightModal();
+      showToast('Saved to Highlights');
+    }
+
+    function updateHighlightNote(id, newNote) {
+      const item = state.highlights.find(h => h.id === id);
+      if (item) {
+        item.note = newNote.trim();
+        saveState();
+      }
+    }
+
+    function deleteHighlight(id) {
+      state.highlights = state.highlights.filter(h => h.id !== id);
+      saveState();
+      renderAll();
+      showToast('Highlight removed');
+    }
+
+    /* ========================================================================
+       9. + ADD STORY MODAL
+       ======================================================================== */
+    function openAddModal() {
+      document.getElementById('add-modal').classList.remove('hidden');
+    }
+
+    function closeAddModal() {
+      document.getElementById('add-modal').classList.add('hidden');
+      document.getElementById('add-story-form').reset();
+    }
+
+    function handleAddStory(e) {
+      e.preventDefault();
+      const title = document.getElementById('story-title').value.trim();
+      const author = document.getElementById('story-author').value.trim();
+      const category = document.getElementById('story-category').value;
+      const source = document.getElementById('story-source').value.trim() || 'Personal Collection';
+      const rawBody = document.getElementById('story-body').value.trim();
+
+      const paragraphs = rawBody.split(/\n\s*\n/).map(p => p.trim()).filter(Boolean);
+      if (!title || !author || !paragraphs.length) return;
+
+      const newStory = {
+        id: 'manual-' + Date.now(),
+        title,
+        author,
+        source,
+        category,
+        origin: 'manual',
+        paragraphs
+      };
+
+      state.library.unshift(newStory);
+      saveState();
+      closeAddModal();
+      switchTab('library');
+      showToast('Added to Your Library');
+    }
+
+    /* ========================================================================
+       10. BACKUP / JSON EXPORT & IMPORT
+       ======================================================================== */
+    function openBackupModal() {
+      document.getElementById('backup-modal').classList.remove('hidden');
+    }
+
+    function closeBackupModal() {
+      document.getElementById('backup-modal').classList.add('hidden');
+    }
+
+    function exportLibraryJSON() {
+      const payload = {
+        exportedAt: new Date().toISOString(),
+        library: state.library,
+        highlights: state.highlights,
+        readIds: state.readIds
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'library.json';
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('Downloaded library.json');
+    }
+
+    function importLibraryJSON(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        try {
+          const data = JSON.parse(e.target.result);
+          if (Array.isArray(data.library)) state.library = data.library;
+          if (Array.isArray(data.highlights)) state.highlights = data.highlights;
+          if (Array.isArray(data.readIds)) state.readIds = data.readIds;
+          saveState();
+          renderAll();
+          closeBackupModal();
+          showToast('Imported library.json');
+        } catch (err) {
+          showToast('Invalid JSON file');
+        }
+      };
+      reader.readAsText(file);
+      event.target.value = '';
+    }
+
+    /* ========================================================================
+       11. INITIALIZATION
+       ======================================================================== */
+    function init() {
+      loadState();
+      setTheme(state.theme);
+
+      // Display formatted date for Today's Desk
+      const todayStr = new Date().toLocaleDateString('en-US', {
+        weekday: 'long', month: 'long', day: 'numeric', year: 'numeric'
+      });
+      document.getElementById('today-date').textContent = todayStr;
+
+      switchTab('desk');
+    }
+
+    window.addEventListener('DOMContentLoaded', init);
+  </script>
+</body>
+</html>
