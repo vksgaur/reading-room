@@ -1,7 +1,239 @@
 {
-  "updatedAt": "2026-12-09T11:53:45.465Z",
+  "updatedAt": "2026-12-10T14:48:15.155Z",
   "count": 25,
   "items": [
+    {
+      "id": "aHR0cHM6Ly9sb25n",
+      "title": "A Wikipedia Of Alternative Facts?",
+      "author": "Peter Rubin",
+      "source": "Longreads",
+      "category": "Longform",
+      "url": "https://longreads.com/2026/12/10/wikipedia-of-alternative-facts/",
+      "date": "2026-12-10T14:00:00.000Z",
+      "readTime": 1,
+      "excerpt": "Once upon a time, people criticized Wikipedia for lacking the rigor of a conventional encyclopedia; now, the massive project is coming under sustained fire from critics who claim b…",
+      "content": [
+        "Once upon a time, people criticized Wikipedia for lacking the rigor of a conventional encyclopedia; now, the massive project is coming under sustained fire from critics who claim bias. From internal meta-editing dustups over Gaza to right-wing assaults on the site&#8217;s reputation, Claire Wilmot digs into how Wikipedia navigates its responsibility to the truth—and how would-be alternatives trip over their own ideologies. A fascinating read (which will probably have a Wikipedia page of its own by the time you read this).",
+        "But the advent of AI has changed how Wikipedia’s critics think about its role in the information space. AI companies are opaque about their training data, but a legal complaint filed by The New York Times against OpenAI for copyright infringement showed that Wikipedia was among the top two websites in a 2019 Common Crawl dataset of the kind used to train GPT-3. Subsequent analyses have found that Wikipedia continues to be a prominent source of LLM training data, so much so that the Wikimedia Foundation now sells paid access to its data to AI companies, partly to offset server strain from data scraping. Experts say Wikipedia is a sought-after source of training data because of its open licensing and because developers consider its pages high quality.",
+        "Wikipedia’s role in LLMs worries many on the American right. In an interview with Sanger last December, Tucker Carlson argued that what is on Wikipedia now affects everyone on the planet. “Few things matter more than this from my perspective,” Carlson said, “how we understand ourselves and the world around us, that’s like, the central human task … and Wikipedia controls that more than any other force.”"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9sb25n",
+      "title": "The Veterinary Hospital That Fights Wildlife Crime",
+      "author": "Seyward Darby",
+      "source": "Longreads",
+      "category": "Longform",
+      "url": "https://longreads.com/2026/12/10/the-veterinary-hospital-that-fights-wildlife-crime/",
+      "date": "2026-12-10T13:00:00.000Z",
+      "readTime": 1,
+      "excerpt": "Recognizing that most of their patients were victims of wildlife trafficking, the staff of a veterinary hospital in South Africa decided that caring for animals “nobody gives a shi…",
+      "content": [
+        "Recognizing that most of their patients were victims of wildlife trafficking, the staff of a veterinary hospital in South Africa decided that caring for animals “nobody gives a shit about” meant catching the perpetrators. They started going undercover to build cases, then chasing down law enforcement until exploited creatures got their day in court. And it all started with some snakes:",
+        "All three snakes—named Eric Clapton, Janis Joplin, and John Cleese by staff—recovered and were released into their native habitat. The satisfaction of not only seeing the snakes return to full health but also seeing the perpetrator convicted was addictive, Lourens says. Being able to stand up for animals seemed to her like a “little superpower”—a way to treat the root cause of the suffering she witnessed at work instead of just its symptoms. She looks back on the snake case as her “gateway drug.” It wasn’t long before Willson approached her again, this time about a tortoise case. They won that one, too.",
+        "“It went on from there,” says Lourens. “We did chameleons, we did owls, with pangolins in between.&#8221;"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9sb25n",
+      "title": "Love (and Lunch) on the Spectrum",
+      "author": "Carolyn Wells",
+      "source": "Longreads",
+      "category": "Longform",
+      "url": "https://longreads.com/2026/12/10/love-and-lunch-on-the-spectrum/",
+      "date": "2026-12-10T12:47:48.000Z",
+      "readTime": 1,
+      "excerpt": "In this piece about navigating mealtimes with his autistic son, Abe Beame reflects on autism, fatherhood, and the ways we connect through food. He also turns a thoughtful eye on hi…",
+      "content": [
+        "In this piece about navigating mealtimes with his autistic son, Abe Beame reflects on autism, fatherhood, and the ways we connect through food. He also turns a thoughtful eye on himself. His expectations for his son’s relationship with food were very different—but as he works through his own version of CBT, Beame gradually realizes that food is still a way for them to connect. Informative, occasionally funny, and moving.",
+        "To get some perspective from an individual on the spectrum who turned cooking into a living, I spoke to chef Joseph Valentino, who works at Point Seven under chef and restaurateur Franklin Becker in the MetLife Building in Midtown. Valentino hates the pop of caviar and the crunch of cabbage. He grew up in New Jersey as a picky eater in his Italian household, where everything was made from scratch, and as a result, he refuses to eat red sauce unless it comes out of his childhood home. But he explains that many of his hang-ups came from the same issues of expectation and lack of transparency. In his profession, through exposure and being able to literally see how the sausage is made, he has overcome many of his preexisting sensitivities. “I would have a fear of trying new things because of my anxiety,” Valentino says. “Working in kitchens, being able to watch food actually being prepped and cooked has allowed me to eat certain things I would not have previously.”"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9sb25n",
+      "title": "What AI Surveillance Sees in the Borderlands",
+      "author": "Cheri Lucas Rowlands",
+      "source": "Longreads",
+      "category": "Longform",
+      "url": "https://longreads.com/2026/12/10/surveillance-towers-border-photography/",
+      "date": "2026-12-10T12:00:00.000Z",
+      "readTime": 1,
+      "excerpt": "For High Country News , Annie Rosenthal writes about surveillance, photography, subjectivity, transparency, and belonging. Rosenthal profiles artist Dylan Anthony Gonzales, who pho…",
+      "content": [
+        "For High Country News , Annie Rosenthal writes about surveillance, photography, subjectivity, transparency, and belonging. Rosenthal profiles artist Dylan Anthony Gonzales, who photographs the AI-powered surveillance towers that watch the US-Mexico border. Gonzales&#8217;s photography emphasizes human-ness, and his art as a whole is an attempt to take back from the government what they&#8217;ve taken from us: data, privacy, dignity.",
+        "Gonzales was curious about how photographic technology itself could make certain points of view seem objective. When he got into UCLA’s photo graduate program, he started experimenting with an agricultural survey camera — the kind Central Valley farmers used in aerial surveys of their fields. Infrared filters and internal algorithms in the camera differentiate crops from weeds, color-coding them to identify which plants to protect and which to remove.",
+        "“The technology is a result of valuing some plant life over others, and visually manifesting that value system,” Gonzales said. He saw parallels in the human world of the Central Valley, “a larger social system of suburban development, agricultural and industrial development that’s continually echoing this idea of belonging and not belonging.”"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9hZW9u",
+      "title": "Ani",
+      "author": "Aeon Video",
+      "source": "Aeon",
+      "category": "Essays",
+      "url": "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one",
+      "date": "2026-12-10T11:01:00.000Z",
+      "readTime": 1,
+      "excerpt": "To help the dead in their journey to reincarnation, these Tibetan nuns work, pray, and keep a light burning day and night",
+      "content": [
+        "To help the dead in their journey to reincarnation, these Tibetan nuns work, pray, and keep a light burning day and night"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9hZW9u",
+      "title": "Our vital systems",
+      "author": "Nathalie Pettorelli",
+      "source": "Aeon",
+      "category": "Essays",
+      "url": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
+      "date": "2026-12-10T11:00:00.000Z",
+      "readTime": 1,
+      "excerpt": "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing",
+      "content": [
+        "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9sb25n",
+      "title": "A Year in Reading: Navigating the Uncanny",
+      "author": "Peter Rubin",
+      "source": "Longreads",
+      "category": "Longform",
+      "url": "https://longreads.com/2026/12/10/navigating-the-uncanny/",
+      "date": "2026-12-10T11:00:00.000Z",
+      "readTime": 5,
+      "excerpt": "Longreads has published hundreds of original stories—personal essays, reported features, reading lists, and more—and more than 14,000 editor&#8217;s picks. And they&#8217;re all fu…",
+      "content": [
+        "Longreads has published hundreds of original stories—personal essays, reported features, reading lists, and more—and more than 14,000 editor&#8217;s picks. And they&#8217;re all funded by readers like you. Become a member today.",
+        "I don’t know how much time you spend on YouTube, but if the amount is greater than zero, you’ve likely experienced the cerebral lurch of hearing a human being say something that’s clearly been authored by AI. This was so common even six months ago (a lifetime these days) that 404 Media ’s Jason Koebler described it as brain-breaking :",
+        "Our brains are now performing untold numbers of calculations per day: Is this AI? Do I care if it’s AI? Why does this sound or look or read so weird? Does this person just write like this? Is this a person at all?",
+        "While I’m annoyed by the tics and groundless poetry of AI-augmented writing, experiencing it through words on a page has been merely that: annoying. When those words are coming out of a person’s mouth, though, annoyance turns into something else entirely. In his 1970 essay “ The Uncanny Valley ,” roboticist Masahiro Mori referred to the “eeriness” we feel when something purporting to be human gives itself away. And reader, I can relate.",
+        "There’s not an official term for the existential nausea of realizing that you’re listening to a replicant. Forty years ago it might have merited a sniglet from Rich Hall ; maybe Jay Leno would have wrung a tepid punchline from it. Now, we seem content to lump it in with all the other little intellectual discomforts of the AI era. It’s just part of the ocean of “slop ick” that has swamped so many digital platforms recently.",
+        "But (as I’ve written many times over the years before my own career became training data) here’s the thing: People do not seem to care. In fact, people love a sham. For every TED Talk rhapsodizing the authentic self, you’ll find a thousand TikToks giving deets on dupes . And when I looked back over the dozens and dozens of editor’s picks I made this year, I realized with some embarrassment that I’m drawn to the uncanny as well.",
+        "Not that slop ick is the topic here. My reading in 2026 widened that aperture a few clicks to encompass the larger—and hopefully lighter—idea of artifice. The faux and the phony, the ersatz, the mock; the pseudo, the bogus, the wolf in sheep’s frock.",
+        "Granted, we should probably begin that tour with the destabilizing technology of the moment. For Nature , Miryam Naddaf and Elizabeth Quill investigate how scientific paper submissions have become rife with hallucinated citations . These aren’t the debunked-by-a-Google-search type that first popped up with the advent of ChatGPT; these are insidious little bastards that might carry the name of co-authors who have published together previously, or share parts of their article titles with real-world papers, or point to links that pass an initial sniff test. Are the researchers who submit tainted work aware of their duplicity? Yes and no, it seems. Certainly, there are plausible causes behind some of these issues. But when even mass filtering fails to catch all the culprits, you have to wonder whether editors are fighting a losing battle.",
+        "Computer-generated prose long predates the present moment, of course. Jill Lepore’s New Yorker story “ The Prehistory of A.I. Slop ” breezes readers through the surprising history of robo-writing, from pathologically trite love letters to a 1964 book of French poetry that sounds as Claude-like as anything today: “The apple shapes the world, but the rain enhances the grapes.” (It’s not poetry, it’s perfection!) Tucked into the humor, though, is a nasty kernel of foreboding. By the fall of 2024, according to one digital marketing agency, machines were writing half of all English-language articles on the internet. Two years on, do you think that proportion has gone down ?",
+        "Before we move away from the engines of our possible demise, it’s worth taking a moment to laugh (to keep from crying) at those building the pistons. In Aeon ’s “ The Looting of Science Fiction ,” Ali Rıza Taşkale lays bare the intellectual swaglessness of today’s technocrats, most of whom have created visions of the future based on other people’s stories from the past—and seem to have done so with all the reading comprehension of GPT-2. Elon Musk overlooking the Foundation trilogy’s anti-authoritarian bent; Mark Zuckerberg’s love of the “metaverse” ignoring Neal Stephenson’s satirical warning; as Taşkale writes, “why fix the world we inhabit when we can spend billions preventing a robot uprising that exists only in the imagination?”",
+        "But not all uncanniness is digital. The food sector in particular seems ripe for gustatory forgery. Sometimes that’s intentional, like Sam Colbert’s story about the dubiously named startup Climax and its quest for vegan cheese that tastes and behaves like the real thing. (Climax has since changed its name for obvious reasons.) Sometimes it’s shaped more like criminal fraud, as with William Ralston’s look at wine scammers selling plonk in falsely labeled bottles. That both these stories came courtesy of The Economist ’s 1843 Magazine may be coincidence, but I also like to imagine that they’re part of an ongoing obsession for one very hungry, possibly hungover, dairy-free editor.",
+        "My own abiding journalistic obsessions include subculture stories, a form that illuminates corners we never knew existed. And this year, both my favorite selections from that category sat comfortably in the land of the synthetic. One is Mina Tavakoli’s dispatch from a celebrity-impersonator cruise for n+1 . Fittingly, the cruise itself is a bit of ruse: It’s not an impersonator-themed cruise, but a regular cruise that just happens to host an annual gathering of celebrity impersonators. They&#8217;re a motley bunch, and Tavakoli’s mischievous style fits perfectly with a floating mall that encourages heavy drinking. The only demerit I can muster up is a distinct lack of slap-happy Carsons , but that’s probably for the best.",
+        "The other subculture story also happens to be perhaps my favorite story of the year—not for its prose or its structure, but for its acuity in identifying and explaining a part of the world that surrounds us daily. In “ It&#8217;s the Music You Hear All Day, Without Ever Noticing ,” Ryan Francis Bradley uncovers the world of “sync music” for The New York Times Magazine . Sync music, which plays quite literally everywhere, is somehow a perfect inversion of uncanniness: It’s music that is composed by humans but feels procedurally generated. It’s the soundtrack to reality shows and HR videos, to unboxing YouTubes and dupe-hunting TikToks. And in a perfect ouroboros, not only is sync increasingly shaping the actual pop music landscape, but AI slop has come for sync music too.",
+        "This brings us to an interesting precipice. The term “model collapse” refers to what happens when AI starts training on AI-generated data, generating the informational equivalent of deep-fried memes. I don’t know how far off that is, or whether we’re already caught in the maelstrom, but it’s not outside the realm of possibility that we need that collapse to happen in order to claw the real back from the regenerated. The only way out of the Uncanny Valley, it seems, might be through.",
+        "Explore all of our annual collections since 2011."
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "The first time I was told to take off my headscarf, I saw how people feel about Muslim women",
+      "author": "Sahar Halaimzai",
+      "source": "The Guardian Long Read",
+      "category": "Longform",
+      "url": "https://www.theguardian.com/news/2026/dec/10/the-first-time-i-was-told-to-take-off-my-headscarf-i-saw-how-people-feel-about-muslim-women",
+      "date": "2026-12-10T05:00:19.000Z",
+      "readTime": 1,
+      "excerpt": "Wearing the hijab did not change who I was, but it changed what I meant to other people. Muslim women’s bodies have become everyone’s territory but their own",
+      "content": [
+        "Wearing the hijab did not change who I was, but it changed what I meant to other people. Muslim women’s bodies have become everyone’s territory but their own",
+        "The crime issue of the Long Read magazine is out now. Click here to order",
+        "I was 17 when I decided to wear the hijab. It was the most spiritual year of my life. It was also the year I discovered raving.",
+        "I had arrived in London in the late 90s, when I was 11. My family had left Afghanistan in 1992, when the men whom the US, Saudi Arabia and Pakistan had armed to fight the Soviets turned on each other and began bombing Kabul continually. We reached London in stages: my mother and other siblings first, then my older brother and me, and years later my father. Like many families forced to flee war, mine had never planned to leave home. We had assumed, as people do, that our house in Kabul would go on being our house in Kabul."
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9wdWJs",
+      "title": "“Can You Feel the Angel?”: Rilke in Spain and the Spirit World",
+      "author": "The Public Domain Review",
+      "source": "The Public Domain Review",
+      "category": "History & Art",
+      "url": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world",
+      "date": "2026-12-09T15:31:00.000Z",
+      "readTime": 1,
+      "excerpt": "In 1912, Rainer Maria Rilke travelled to Spain after an Unknown Woman materialised during a Duino Castle séance, promising to meet him in Toledo, on a bridge flanked by towers. To …",
+      "content": [
+        "In 1912, Rainer Maria Rilke travelled to Spain after an Unknown Woman materialised during a Duino Castle séance, promising to meet him in Toledo, on a bridge flanked by towers. To mark the centenary of the poet’s death, Sandra Richter recounts the Spanish adventure, during which Rilke feasted on the works of El Greco, communed with goats, and wrote some of his most visionary poetry."
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9wdWJs",
+      "title": "Demanding the Impossible: Bruno Taut’s Alpine Architektur (1919)",
+      "author": "The Public Domain Review",
+      "source": "The Public Domain Review",
+      "category": "History & Art",
+      "url": "https://publicdomainreview.org/collection/alpine-architecture",
+      "date": "2026-12-09T15:25:00.000Z",
+      "readTime": 1,
+      "excerpt": "Paper architecture from an idealist city planner who imagined renovating the Alps.",
+      "content": [
+        "Paper architecture from an idealist city planner who imagined renovating the Alps."
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Unromantic Nudity: The Offline Pleasures of Life Drawing",
+      "author": "Sam McKinniss",
+      "source": "The Paris Review",
+      "category": "Literature",
+      "url": "https://www.theparisreview.org/blog/2026/12/09/unromantic-nudity-sam-mckinniss/",
+      "date": "2026-12-09T15:21:52.000Z",
+      "readTime": 11,
+      "excerpt": "All images untitled, 2026, graphite on paper, dimensions variable. Courtesy of Sam McKinniss.",
+      "content": [
+        "All images untitled, 2026, graphite on paper, dimensions variable. Courtesy of Sam McKinniss.",
+        "We were entering tax season. Life sucked in ways I could no longer countenance. The wealth inequality gap was on full display everywhere, although nobody saw it since we were staring at iPhones. New York had transformed, had been made inhospitable to every other pursuit save for staring at iPhones. The largest city in America looked like an open-air drug market, with millions of iPhone addicts hunched over and using, for hours on end in broad daylight. It was ruining our posture; there were cricks in our necks. The taxes levied against my income would only serve to finance the deadliest, most hell-bent projects imaginable, whose progress, of course, we were monitoring on iPhones. There were other, more tangible threats to my personal well-being that I can’t even talk about. I had come to hate life again. On an individual level, this is not a very big deal every once in a while, but there was a lot on my plate. I was in danger of losing my sense of humor. Without that, who knows what might happen.",
+        "I needed, perhaps, to pursue a humanity on terms not dictated by tech. I decided to begin drawing the nude on Thursday mornings at the local art association not far from where I live half the time in northwest Connecticut. I thought I might inch my way toward a better perspective, refine my blunted sensitivities along the way, regain a more active interest. Fix your heart or die, as David Lynch said. I didn’t want to hate everything so much.",
+        "I began my life-drawing practice during another hateful period, as a high school student in suburban central Connecticut. I was given Saturday morning rides to the nearby art college, until I was later admitted there full-time on a scholarship. I was young and talented, but also moody and anxious. Mercifully, the people with decision-making power only noticed potential, thereby granting the scholarship. There is a credible version of this story in which I could claim, if I wanted to, that looking at naked people on weekends for a year or two saved this sad former teen’s life. But it wasn’t all about access to naked people. It was also about getting out of the house.",
+        "I remember another teen student there. I was immediately drawn to her; I found her relatable. She wore heather gray sweatpants, ratty sneakers, an old flannel shirt over a camisole. Her long, unwashed, badly highlighted hair was a mess. Her affect was stoned and perplexed. She could deliver a punch line, however, as well as the occasional gentle riposte. She emanated a dozy, off-kilter glamour. We worked side by side. She was no good at drawing, not that she cared. I appreciated that—the way she defended herself from our instructor’s critiques. Like the time she was criticized for drawing a fanciful picture of a weeping willow instead of the model in front of us. I couldn’t help noticing dozens of self-inflicted scars slashed all over her forearms. This was an alarming thing people did at the time, and probably still do.",
+        "I also remember visits to the local library, where I would consult the Artistic Anatomy by Dr. Paul Richer, edited and translated from the French by the scholar, artist, and curator of American art Robert Beverly Hale. From this I would make copies in sketchbooks, further enriching my progress. Recently, I went out and purchased a secondhand copy. What fun to revisit Richer and Hale. The precise level of detail is informative, authoritative. As you will see, the backbone really is connected to the neck bone, only there are a lot more than just two bones! From top to bottom: seven cervical vertebrae, twelve dorsal, five lumbar, followed by a sequence of nine false vertebrae making up the sacrum and coccyx.",
+        "In his introduction to the Anatomy , Hale writes,",
+        "Anatomical plates, no matter how excellent, are essentially two dimensional; they cannot suggest the full shape of the bones. They can, however, point out proportional relationships and salient areas to be studied. I therefore strongly urge any student who is studying this (or any other) work on artistic anatomy to make every effort to acquire some bones. Real bones are the best, though nowadays medical supply houses have excellent plastic reproductions that are not too expensive.",
+        "Found “as is” at the Strand bookstore, my copy’s prior owner had underlined the above passage in red crayon, with this contention noted in the margin:",
+        "I disagree—A real skeleton is a MUST . Plastic bones are a poor substitute &#8211; for the artist—&gt; You MUST draw from bones",
+        "Of course, there is plastic in our blood, and we put it there, collectively as a species, by accident. Whenever I see plastic, especially if it is in the shape of a bone, there must be a small part of me that recognizes itself, and that’s important because representation matters.",
+        "But I digress. The teen life-drawing classes felt very mature, something I always wanted to be. That is, a full-fledged adult, in my own flesh, bone, plastic, et cetera. Even so, the discipline’s academic nature is meant to subordinate active eroticism, even while keeping all the sex parts on view. At “the moment of nakedness first perceived, an element of banality enters,” John Berger writes in Ways of Seeing , a large portion of which is devoted to the nude. “We need the banality which we find in the first instant of disclosure because it grounds us in reality. But it does more than that. This reality, by promising the familiar, proverbial mechanism of sex, offers, at the same time, the possibility of the shared subjectivity of sex.”",
+        "Since I was closeted, this suited. I only needed to see. Liberated sexual exploration as actual lived experience would eventually follow, in due time and in private. With that sense of promise, I kept up with nude models in one way or another for the better part of the following fifteen years, then lapsed, basically, when my exhibition career picked up steam and I could afford my own studio, my own set of contemporary aesthetic concerns, a market position, and an iPhone addiction.",
+        "This time around, I rediscovered that I truly enjoy doing it. Joining the art association made me feel exactly like a cliché of an artist, which I embraced with some relish.",
+        "The experience is brief by design. Poses are capped at either five or twenty minutes, sometimes thirty. In gradual stages, I began feeling less dreadful. Something like pressure does creep in, forcing me to find the picture in the person standing there and put it down quickly before the timer runs out. And yet this feels nothing like what I associate with pressure in every other area of life. No anxiety, no second-guessing, no failing, no fear. Just the elegant procedure and economy of line, the speed of insight, the nimble glow of volume achieved via shading and crosshatching. The contrast of light and dark, that eternal dichotomy. The pleasure of low stakes; the sense of belonging, as if to a guild; the satisfaction of restoring confidence in hand, eye, and mind, their synaptic coordination and circuitry. If more time were allowed, the model would tire and require more breaks, thus dashing my own concentration, my observational flow state. So five or twenty minutes is enough. Having enough is a kind of wealth I’d forgotten about.",
+        "I mentioned coordination and circuitry between the hand, eye, and mind. The relationship between model and artist establishes a sort of coordinated circuit as well. This is dissimilar from any other relationship you will find in any other system network foregrounded on shared beliefs, be it social, professional, political, or religious. Life drawing sets up a totally organic transmission of visual information from one human being to another. One is revealing him or herself to be perceived, processed, and transcribed by the mimetic intelligence and dexterity of another. Both occupy the same premises; both are glad to be there. Indeed, they are sharing a room as well as a belief in what they do together. There is no agent, no producer, no director. No photography, not even camera phones. No dealer, no collector. As soon as one’s formal education has concluded, there is no teacher. There is creativity, decorum, and the art association monitor, a largely perfunctory role requiring only what you would expect from a committed volunteer.",
+        "Besides that and the modest cash fee paid to the model, there is little to no mediation interrupting the two human presences, especially if you accept rudimentary drawing tools as mere extensions of the recording body, in use since the dawn of mankind. This has never once felt pornographic, never once exploitative; it’s like the opposite of being online.",
+        "I have drawn Sex Nerd a number of times since last winter. She returns often, whenever the art association books her to model for us. I love Sex Nerd. I love her in every way I can without having to develop a relationship with her beyond these Thursday-morning sessions. Which is to say I love her not very deeply, and yet I feel an affinity. Something within her demeanor presents to the small world of the art association as an opportunity to think and draw. The other models on rotation also have fake names given to them in my mind, such as Hot Modern Dancer, Good Time Grandma, Woke Demure Person, and Retired White-Collar Pervert. I like them just fine, but not like I love Sex Nerd. Perhaps it takes one to know one.",
+        "When we first met, I could tell she was a nerd because of the anime stickers, patches, and iron-on decals adhered to her clothing and personal effects, set aside in an unfolded pile near the door. This haphazard non-arrangement of items brought to mind the tossed-off enthusiasm of fast, casual sex—hence the nickname.",
+        "It’s none of my business, but I think she is in her late twenties. Her face is long. Stoic? I don’t know her well enough to say, but there is a suggestion. She has large eyelids half covering her huge, deep-set light gray eyes on either side of her proud nose, above her quaint little pout.",
+        "“Has anyone ever told you you look like Virginia Woolf?” I once asked.",
+        "“I don’t know who that is. Most people say I look like my mom.”",
+        "In The Nude: A Study in Ideal Form , Kenneth Clark writes that “the state of mind that has produced the nude” is “at the opposite pole of creative activity” from that of empathy: “A mass of naked figures does not move us to empathy, but to disillusion and dismay.” And yet, the more often I draw Sex Nerd, the better I see her; the less I get to know her, the lighter the burden. The situation engenders a paradox not unlike empathy. Or, to quote Berger again, “the offering of the means for creating a shared mystery.”",
+        "Sex Nerd is given to smiling when engaged in conversation, though not on the model stand, so pouting it is. Muscular torso, polite breasts, massive behind, great big thighs, calves, and ankles, unshaven body hair as well as a voluminous brown ponytail falling partway down her back. Her skin could be better, but nobody’s perfect. She is wonderful at holding still.",
+        "If I may now quote another Englishman, Quentin Crisp, at some length,",
+        "I was determined to be as Sistine as hell. It was fully in accord with my endeavor to live in the continuous present from head to foot. Unfortunately I was not naturally equipped to carry out this mission. I was undersized in all respects except for a pigeon chest and a huge head. When stripped, I looked less like ‘Il David’ than a plucked chicken that died of myxomatosis. It could hardly have been otherwise. I had lived most of my life by starving and gorging alternately and had never taken any exercize [sic] other than walking the streets. However, I twisted and turned, climbed up the walls of life rooms and rolled on their paint-daubed floors morning, nude, and night for several days a week for six years. The students were furious.",
+        "As Crisp tells it in The Naked Civil Servant —his memoir of twentieth-century gay life, bohemian poverty, and live fine art modeling—the tawdry yet priceless human comedy of it all remains always on offer, in art as in life. People are amusing and easily titillated.",
+        "Retired White-Collar Pervert once started drinking wine from a stemmed glass on the model stand at eleven ten in the morning and insisted on doing so “as a pose.” We drew him like this.",
+        "Hot Modern Dancer became semi-erect while in a supine position. The entire roomful of artists made urgent work of this, watching to see if he’d wrest control of his errant penis while maintaining recumbency (he did). To my left was another regular, a prim gentlewoman whose words and actions are ruled by tasteful discretion as well as charity for those less fortunate, though not in this instance. Clearly moved, she turned to me afterward to say that he was her favorite. The other models, she said, were “frumpy” by comparison.",
+        "A third example: Sex Nerd tripped and fell nude. She was still in her slippers but not wearing glasses. She must have misapprehended the uneven patch of poured concrete floor in the threshold demarcating the hallway from the studio. Her fall appeared to me in the unwelcome manner of an unknown taboo, simultaneously revealed and transgressed. I’d never seen anything like this, and I never should have. No one should see a naked woman hit the ground thudding and for some reason, I never knew this before. Had never even thought of it.",
+        "“It’s okay, I studied ten years jiujitsu. I know how to fall.”",
+        "Sex Nerd got up again. Just in case that wasn’t a joke, my fellow draftsmen and I took her martial arts comment at face value and decided nothing was the matter with her. Was she saving face? I value that. We were there to look at and draw her. She was there to model. If a bruise developed someplace on her body, we would have included that in our drawings as a bit of realism, perhaps. Something else for us to do with our charcoal and graphite.",
+        "She made her way to the platform and held a pose, arms akimbo. The monitor adjusted the overhead lights, switched on the space heater pointed at her, then set the timer. The rest of us scrutinized and committed this woman to paper. Four five-minute poses as warm-ups, followed by four twenty-minute poses, with short breaks in between. Not enough time to make art, but enough as an exercise, a synchronized workout for the eye and the hand and the brain and the model. I didn’t notice any bruising.",
+        "Sam McKinniss is a visual artist whose paintings have been the subject of solo exhibitions at, most recently, Jeffrey Deitch in New York and David Kordansky Gallery in Los Angeles. His essay &#8220; Fisher of Men &#8221; was published in our Fall issue, no. 257."
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9kYWls",
+      "title": "The Real History of Hitchcock’s Bodega Bay",
+      "author": "The Editors",
+      "source": "JSTOR Daily",
+      "category": "Culture",
+      "url": "https://daily.jstor.org/the-real-history-of-hitchcocks-bodega-bay/",
+      "date": "2026-12-09T14:35:17.000Z",
+      "readTime": 3,
+      "excerpt": "Bodega Bay, California, is perhaps best known today for its association with Alfred Hitchcock. The coastal town and the nearby inland town of Bodega (not to be confused with each o…",
+      "content": [
+        "Bodega Bay, California, is perhaps best known today for its association with Alfred Hitchcock. The coastal town and the nearby inland town of Bodega (not to be confused with each other) served as filming locations for Hitchcock’s 1963 film The Birds . Located almost seventy miles north of San Francisco along California’s famous Highway 1, what was once a small fishing town is now a popular tourist destination. But long before earning its Hollywood fame, Bodega Bay already had a notable history.",
+        "Photographs in Sonoma State University’s North Bay Historic Preservation Digital Collection help tell the story of this part of Northern California. The collection documents the region’s social and cultural history through its architecture, with a focus on sites dating back to the mid-nineteenth century.",
+        "In the early nineteenth century, Bodega Bay was at the southern end of Russian colonial settlements in North America. Fort Ross, north of Bodega Bay and also in Sonoma County, would serve as a major Russian settlement in the region. But the Russians had established a presence in Bodega Bay before the founding of Fort Ross. Called Port Rumiantsev by its Russian occupiers, Bodega Bay was a stop on a Russian scientific expedition in 1818. Among those on the expedition was the artist Mikhail Tikhonovich Tikhanov. As Glenn J. Farris explains in his study of Tikhanov’s work , “Tikhanov’s assigned duty was to record in drawings native peoples of the various places visited. Paintings of indigenous peoples were to be done both full face and profile to fully capture the ornamentations, tattoos, etc. The five drawings known from the visit to Bodega Bay are particularly notable because they were the only known drawings of Bodega Miwok people.” Because of the Russian base at Fort Ross, the drawings were initially misidentified as depictions of the Pomo, but scholars later established that they depicted Bodega Miwok people.",
+        "The Russian-American Company sold Fort Ross and its Californian territories in 1841, after abandoning its sites in the 1830s due to high costs and unpredictable trade. Mexico ceded California to the United States under the 1848 Treaty of Guadalupe Hidalgo, and California officially became a state in 1850.",
+        "By the mid-twentieth century, Bodega Bay would become a focal point of the burgeoning environmental movement. In 1958, Pacific Gas & Electric (PG&E), the main utility provider in Northern California, proposed building a nuclear power plant on Bodega Head, just outside the coastal town. Although landowner Rose Gaffney opposed the project and refused to sell, the land was acquired through eminent domain. PG&E would eventually withdraw its plans in 1964 , having already begun digging for the foundation, amid public outcry over the project.",
+        "Public concerns about the nuclear plant ranged from the potential destruction of a scenic location to its impact on Bodega Bay’s fishermen to worries over the safety of nuclear power. The Sierra Club became involved in the campaign against the nuclear power plant, and as Thomas Wellock explains in his history of the event , “Bodega marked the beginning of a transition in the traditional conservationist agenda of preserving a remnant of scenic lands for public use favored by older Sierra Club members, to a new generation’s concern for the influence of economic growth and technology on the environment generally.” While the Sierra Club’s membership in the 1930s and 1940s consisted largely of hikers and other outdoor enthusiasts, the Bodega campaign marked a shift toward a more activist approach to conservation.",
+        "And this brings us back to The Birds , which was filmed amid Bodega Bay’s debate over nuclear power. Scholars have noted how Hitchcock’s approach to architecture in the film differs from his approach in other horror films. Kyle William Bishop explains how in previous films , such as Rebecca and Psycho , “Hitchcock has rendered the houses as explicit locations of peril and menace,” but “in The Birds , on the other hand, the Brenner home is initially presented as a place of warmth, hospitality, and safety.” That sense of safety gradually erodes over the course of the movie. And while the house that served as the Brenner home in the film is no longer standing, The Birds fans can still see the Potter Schoolhouse and St. Teresa of Avila Church in nearby Bodega and pop into The Tides Wharf & Restaurant in Bodega Bay.",
+        "The post The Real History of Hitchcock’s Bodega Bay appeared first on JSTOR Daily ."
+      ]
+    },
     {
       "id": "aHR0cHM6Ly9hZW9u",
       "title": "The mystery of ‘Green Arabia’",
@@ -14,69 +246,6 @@
       "excerpt": "This ‘Empty Quarter’ of the world is teaching us that ancient humans were looking for more than just the right climate",
       "content": [
         "This ‘Empty Quarter’ of the world is teaching us that ancient humans were looking for more than just the right climate"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9sb25n",
-      "title": "The Longreads Questionnaire, Featuring Nicole Chung",
-      "author": "Longreads",
-      "source": "Longreads",
-      "category": "Longform",
-      "url": "https://longreads.com/2026/12/09/questionnaire-nicole-chung/",
-      "date": "2026-12-09T11:00:00.000Z",
-      "readTime": 7,
-      "excerpt": "I first found Nicole Chung in the earlier and happier days of Twitter—she was among the writers whose banter and recommendations I enjoyed, and it was on that platform that I disco…",
-      "content": [
-        "I first found Nicole Chung in the earlier and happier days of Twitter—she was among the writers whose banter and recommendations I enjoyed, and it was on that platform that I discovered her personal writing on adoption. In her 2018 debut memoir, All You Can Ever Know , Chung wrote about the complexities of transracial adoption: She chronicled her experiences as a Korean adoptee, raised by a white family in Oregon, and her adult search for her biological family. Her second memoir A Living Remedy , a New York Times Notable Book of 2023, explored family, class, and loss.",
-        "We&#8217;ve been fortunate to publish Chung before, including an excerpt from her best-selling debut and an essay on writing about her own life while grieving . In a conversation with Victoria Namkung , she discussed how her memoir took shape, her adoptive parents&#8217; well-meaning but damaging &#8220;colorblind&#8221; approach to race, and motherhood.",
-        "In Chung&#8217;s answers below, she says nothing has shaped her more than reading: &#8220;I genuinely don’t know who I’d be or how I’d have made it out of my hometown without the books I read, the stories I wrote, and the teachers who encouraged me.&#8221; Formerly the editor-in-chief of Catapult magazine and the managing editor of The Toast , she considers editing a privilege, and says that her writing has improved with thoughtful editing.",
-        "Chung brings this expertise in editing and memoir writing to her 2027 Memoir Year workshop . This intensive course will run over Zoom, beginning in February and ending in November, and is open to writers working on a memoir, a memoir-in-essays, or an essay collection. Sessions will include craft discussions, reflection and writing exercises, and in-depth workshops to help writers identify and hone their strengths. Chung is holding a virtual info session next Tuesday, December 15, at 7 p.m. ET. If you&#8217;re interested in working with her and have questions, RSVP today for the session, and then settle in and spend some time with her below.",
-        "In a small community in Oregon, about five hours south of Portland and six hours north of San Francisco. The population was something like 95% white when I lived there, so I was very eager to escape. But it was and remains a beautiful place, entirely surrounded by mountains.",
-        "Every place I’ve lived as an adult has eventually felt like home to me. Going back to Baltimore always makes me feel 22 again, in a good way. My kids were both born in North Carolina, and so when I think of their earliest days I also miss Durham and the little blue house we lived in. The place that has felt the most like home to me is probably Seattle, where I was born and adopted and still have family.",
-        "When I was born, I wasn’t expected to thrive, even if I survived; between that and being given up for adoption, I suppose I grew up feeling like I had something to prove. Moving far from home and having to be financially independent at a young age had a big impact on me as well. But nothing has shaped who I am or how I think as much as reading has—I genuinely don’t know who I’d be or how I’d have made it out of my hometown without the books I read, the stories I wrote, and the teachers who encouraged me in both.",
-        "Depends what I’m trying to do! My favorite time of day to read and write and be productive is from around 10 a.m. to 3 p.m.—which is no accident; over the years I’ve been conditioned to get a lot done during the school day. My most peaceful, restorative time—and thus my actual favorite time of day—is in the evening, if there’s no more work or chores or obligations and I can relax and be present with the people I love.",
-        "I believe I’m an excellent editor. It was my day job for nearly a decade, and I still take on freelance editorial projects when I can, both because I need the work and because I’d miss it otherwise. As a writer, nothing has helped my work more than the attention of a thoughtful editor, and I consider it a privilege every time I get to give that kind of support, care, and attention to another writer.",
-        "My mom died the same month I turned 39. The following year, a relative sent me the 40th-birthday gift she had picked out for me before she died, an emerald ring (emerald is my birthstone). It’s the last gift I got from my mom, and the only gift anyone has managed to send to me from beyond the grave.",
-        "Katsu donburi has been my go-to comfort meal since childhood. I love to make and eat 김밥 and 만두 with my kids. And my spouse, whose mother’s family is Lebanese, is always making delicious things for us like stuffed grape leaves, kibbeh, tabbouleh, arayes, and loubieh, so those are some of my favorite comfort foods now, too.",
-        "I love all sorts of music and have over a dozen playlists I rotate through, depending on my mood, but if I’m working—especially if I need to lock in—I like it to be as quiet as possible. My actual favorite sound in the world is my kids just laughing and being silly together.",
-        "My eldest recently started college, so I’ve been thinking a lot about her first 18 years, how quickly they went, and all that’s involved in the work of loving and learning about and eventually launching a child into the world. It’s the hardest thing I’ve done, and one of the most important, and I am thrilled for her new life and independence and deeply proud of the person she’s chosen to be.",
-        "My favorite place to be with a book is my sunny living room, with a view of the trees out back, but like everyone else I also spend way too much time reading on my phone in bed (despite how much my neck suffers for it).",
-        "Oh, lord, it was probably related to some show I watch—in the past week alone, I have read so many articles about season 4 of The Gilded Age .",
-        "The New York Review of Books , The Point , Orion . And I’m excited about Washington Monthly ’s The Reader !",
-        "This recent New York Times Magazine story about how much more difficult and dangerous women’s healthcare has become in Idaho since the state’s abortion ban went into effect.",
-        "A galley of my friend Tajja Isen’s brilliant new memoir, Tough Love: A Lesson in Mentorship and Submission, out this March. ( Preorder it !)",
-        "In my opinion, my second book, A Living Remedy , is the best and also the toughest thing I’ve written. And, speaking of #longreads, I’m proud of this reported story focused on some birth mothers’ experiences with open adoption.",
-        "A great book, a long walk, or a coworking session with a friend.",
-        "I turn to many writers for this, but most often poets. Some enduring faves whose collections I’ve dog-eared: Lucille Clifton, Jane Hirshfield, Tracy K. Smith, Linda Pastan, W. S. Merwin.",
-        "Ha, I feel like if I truly knew the answer I wouldn’t overuse those words! As an editor, I’m trained to look for repetition and have gotten much better at spotting it in my own work. But I will never forget my editor Julie Buntin highlighting a few words I kept repeating in the manuscript that became All You Can Ever Know —basic, utilitarian words, like first or many or still . She started out leaving comments like “rep.,” “second rep.,” etc., and by the fifth or so she would just drop a “!” or a little smiley face 🙂 in the margin for me to cringe at.",
-        "I don’t feel guilty for any of my pleasures, but I acknowledge that frequently relying on television as a means of powering down my brain before sleep is probably not the healthiest of habits.",
-        "The ability to understand and speak any language.",
-        "I don’t know that I identify with them, exactly, but koi, which represent perseverance and transformation, are very important to both my older daughter and me. She’s an artist, and her signature sketch is a koi. We recently got matching koi tattoos, so I think of her every time I see mine.",
-        "The answer I want to give: “Read.” And it’s often true, but I also spend a not insignificant amount of my leisure time praising and cuddling with the dog.",
-        "If we’re talking about a humble time capsule to bury in my yard, then maybe just a packet of family photos, a piece of art by each of my children, and copies of my books.",
-        "I have an office, but my favorite spot to work is at my kitchen table, right next to the biggest window in the house (I wrote more about this here ).",
-        "Nicole Chung is the author of the award-winning memoir A Living Remedy , which was named a Notable Book by The New York Times and a Best Book of the Year by over a dozen other outlets. Her bestselling debut All You Can Ever Know was a finalist for the National Book Critics Circle Award and has been translated into several languages. Chung has written for The New York Times Magazine , The Guardian , Time , Esquire , Harper’s Bazaar , and Condé Nast Traveler, among many others."
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9sb25n",
-      "title": "A Year in Reading: When the Tough Get Going",
-      "author": "Krista Stevens",
-      "source": "Longreads",
-      "category": "Longform",
-      "url": "https://longreads.com/2026/12/09/a-year-in-reading-tough-get-going/",
-      "date": "2026-12-09T10:00:00.000Z",
-      "readTime": 4,
-      "excerpt": "Longreads has published hundreds of original stories—personal essays, reported features, reading lists, and more—and more than 14,000 editor&#8217;s picks. And they&#8217;re all fu…",
-      "content": [
-        "Longreads has published hundreds of original stories—personal essays, reported features, reading lists, and more—and more than 14,000 editor&#8217;s picks. And they&#8217;re all funded by readers like you. Become a member today.",
-        "Last year, in reflecting on my reading in my year-end essay, &#8220; When the Going Gets Tough ,&#8221; I highlighted a series of difficult stories, stories that occupied space in my mind long after I read them. Chief among them was Aaron Parsley&#8217;s piece “ The River House Broke. We Rushed in the River. ” for Texas Monthly . Parsley reported from Kerr County, Texas, where in the early hours of July 4, 2025, a flash flood on the Guadalupe River lifted his family’s cottage off its foundation and tore it apart. He and six relatives were asleep inside. His young nephew died in the flood. Parsley revisits the devastating aftermath in &#8220; The Guadalupe Swept Us Away. This Is the Story of All That Came After ,&#8221; published in May. Here, he looks catastrophe right in the eyes: &#8220;My life, like letters in an anagram, would be rearranged to mean something new,&#8221; he writes. This is a necessary and sobering look at what it means to survive and how to start over when an important person in your life passes unexpectedly.",
-        "A couple of weeks after I wrote last year’s essay my mom went into cardiac arrest and died unexpectedly on Christmas Eve. She was there and then she was not. My dad, anguished, could not make the decision to take her off of life support. That fell to me. Loss has been at the forefront of my thoughts this year and reading about how others cope has helped me to process my own. In an excerpt from Sally Hayden’s book, This Is Also a Love Story: A Reporter’s Search for Goodness in a Cruel World , at Literary Hub , Hayden introduces us to Yuji Akagawa . After a 9.1 magnitude earthquake struck Japan on March 11, 2011, Akagawa created a public post office and community space where survivors could share their letters to lost loved ones, letters that Akagawa collects in binders that can be read by members of the public to help them in their grief. Akagawa calls it “the drifting post,” because “the letters drift between heaven and earth.” How moving to make a space for others to heal, to make beauty out of tragedy.",
-        "Gabriel Furshong&#8217;s piece, &#8220; Let This Darkness Be, &#8221; came just when I needed it. For Earth Island Journal , Furshong visits the Dark Sky Sanctuary in Montana’s Medicine Rocks State Park where he literally practices sitting with darkness to be able to see the light of stars. I&#8217;ve found this story meaningful in a figurative sense as well. The light is there, but sometimes we&#8217;re just not able to see it.",
-        "While the light eluded me for a time, I did notice a shift in the stories I gravitated toward, the pieces that stuck with me in 2026. I was looking for a lift, a mood boost, a little distraction, some solace. I found that being of service, in this case to plants, is a way to invite the light in. Seth Kaplan&#8217;s Orion piece, &#8220; The Tomato Cure ,&#8221; brought to mind the simple, tactile pleasures of gardening, of how watering, weeding, and pinching spent blossoms makes way for new growth. It&#8217;s a great reminder that offering care is often more a reward for the carer than the cared-for.",
-        "I was not alone while tending my flowers. I often stopped to listen to birds calling around me. While working on a piece you&#8217;ll see at Longreads in January, I downloaded the Merlin app to identify the birds of my hinterland home. (As it turns out, the maestro of my dawn and evening chorus is not the American robin, as I had long thought. It&#8217;s the red-eyed vireo .) Kulsoon Ijaz found solace in birds this year, too. In &#8220; On Loving Birds ,&#8221; her debut essay for Guernica , she writes, &#8220;And if I were to stop hiding behind trivia, I would tell you that I love birds because they saved me too,&#8221; as she recalls enduring a lengthy illness. I&#8217;ve kept recordings of &#8220;bird radio&#8221; during its late spring peak. Listening to them always brings a sense of peace.",
-        "While I was among my bird &#8220;community,&#8221; literally in the middle of the bush, I read two pieces about human community that I&#8217;ve turned to again and again because both remind me that my people have my back, and make space for me, no matter what. In &#8220; There’s No Place Like Group Chats ,&#8221; for The New Yorker , Hanif Abdurraqib revels in a series of different groups that he&#8217;s been chatting with over the years and how the camaraderie he feels in these spaces has kept him afloat in good times and bad. Abdurraqib&#8217;s piece sits in conversation with &#8220; 16 Hours in an Oakland Dive Bar ,&#8221; in which Azucena Rasilla profiles Club 2101 over a period of 24 hours for The Oaklandside . Using deft prose accompanied by Sarahbeth Maney&#8217;s compelling photography, Rasilla gives you a deep appreciation for this welcoming space that means so much to so many people from different walks of life. “I can tell whenever a regular comes in, because they’re greeted with hugs and kisses,” she writes. “. . . they all support each other, whether someone needs help with their plumbing, their taxes, or going through a tough time.” It’s a community that feels like home. Don&#8217;t we all deserve to have a place where we can go to get our fill, in more ways than one?",
-        "Explore all of our annual collections since 2011."
       ]
     },
     {
@@ -133,24 +302,6 @@
       ]
     },
     {
-      "id": "aHR0cHM6Ly9sb25n",
-      "title": "Their New Apartment Came With Legendary Graffiti. Should They Keep It?",
-      "author": "Cheri Lucas Rowlands",
-      "source": "Longreads",
-      "category": "Longform",
-      "url": "https://longreads.com/2026/12/08/apartment-graffiti-sane-smith/",
-      "date": "2026-12-08T16:00:00.000Z",
-      "readTime": 1,
-      "excerpt": "Jake and Kasey Tilove bought an apartment in Jackson Heights, Queens. The property came with a special feature: one bedroom painted with colorful murals by the late David ‘Sane’ Sm…",
-      "content": [
-        "Jake and Kasey Tilove bought an apartment in Jackson Heights, Queens. The property came with a special feature: one bedroom painted with colorful murals by the late David ‘Sane’ Smith, a prolific graffiti artist in NYC in the ’80s. After learning more about Sane in a documentary, the couple &#8220;wanted to keep the legend alive,&#8221; writes Ed Shanahan. In this story, Shanahan remembers a young artist gone too soon, and recounts how the Tiloves end up connecting with Sane&#8217;s brother, Roger Smith, to find a way to preserve the piece.",
-        "Over the next several weeks, Tilove and Smith went back and forth about how to proceed. “I told Roger early on that I wanted to avoid caring more about the art than he did,” Tilove said in late May. “I fear I may have crossed the line.”",
-        "In graffiti culture, he explained, “we were always taught to not really value your product.”",
-        "“You do it, you enjoy it,” he continued. “If you’re lucky, you take a photo of it, and then it’s gone.”",
-        "Yet he did not seem ready to let this piece of his brother’s legacy go. Strategies involving a crane, for nearly $40,000 (legally) or sneaking the wall out during a sheet-rock delivery (not so much) were discussed and dismissed."
-      ]
-    },
-    {
       "id": "aHR0cHM6Ly9kYWls",
       "title": "The Humanities as a Compass in a Post-Truth World",
       "author": "Maria Papadouris",
@@ -185,37 +336,6 @@
         "The humanities offer us a way to live meaningfully in the world. As we face the challenges of a post-truth society, we need to do more than simply analyze information. We need to build a future grounded in empathy, reason, and a shared commitment to the truth.",
         "This is the final installment of a series that first appeared on the JSTOR Blog about the enduring importance of the humanities. Read the first two installments here and here .",
         "The post The Humanities as a Compass in a Post-Truth World appeared first on JSTOR Daily ."
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9sb25n",
-      "title": "Is This Working?",
-      "author": "Seyward Darby",
-      "source": "Longreads",
-      "category": "Longform",
-      "url": "https://longreads.com/2026/12/08/hr-conference-essay/",
-      "date": "2026-12-08T14:00:00.000Z",
-      "readTime": 1,
-      "excerpt": "SHRM, short for the Society for Human Resource Management, is pronounced &#8220;sherm&#8221;—&#8221;a sonic experience,&#8221; Amanda Chicago Lewis points out, &#8220;that uncannil…",
-      "content": [
-        "SHRM, short for the Society for Human Resource Management, is pronounced &#8220;sherm&#8221;—&#8221;a sonic experience,&#8221; Amanda Chicago Lewis points out, &#8220;that uncannily conveys exactly the cringe feeling most people have about HR.&#8221; Lewis attended SHRM&#8217;s annual conference to learn what HR people talk about when the rest of us aren&#8217;t around. Between lackluster remarks by Joe Biden and an awkward pickleball training session with Andre Agassi, drinks were drunk, workplace tea was spilled, and cringe ran rampant:",
-        "About 65 hours into the conference, I began to wonder whether HR somehow attracts the kind of person who blissfully misses the point of delicate conversations, or at least chooses to ignore uncomfortable realities.",
-        "Multiple people referred to San Diego, for example, as “the first place in California,” as though neither the land itself nor any other humans had existed before the Spanish arrived. Then there was the HR woman who told me she had learned in a breakout session that “inclusion means everyone can talk about their feelings.” On another day, I winced as the chief executive of Bank of America accepted an award for “Ethical Leadership,” which he was given because his “business decisions” have “impacted society in a positive manner.” Everyone around me was smiling with loving and patient eyes, applauding the “Ethical Leadership” of a man whose tenure had coincided with the company ending up on multiple lists of top corporate tax avoiders, a man who has been criticized by shareholders for commuting via company jet from his home in Massachusetts to headquarters in North Carolina. That evening, as the sun set over women in zebra print and men in Hawaiian shirts chasing calamari with passionfruit margaritas, I listened to a white woman in her 30s tell a story about a pandemic romance. “It was a great match,” she said, dreamily. “He was Black, and I was very active in Black Lives Matter.”"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9sb25n",
-      "title": "You Had to Hear It",
-      "author": "Krista Stevens",
-      "source": "Longreads",
-      "category": "Longform",
-      "url": "https://longreads.com/2026/12/08/new-orleans-oral-history/",
-      "date": "2026-12-08T13:00:00.000Z",
-      "readTime": 1,
-      "excerpt": "Carl Harrison Jr. explores the soundscapes of New Orleans in this oral history for Oxford American . He asks rapper Alfred Banks, saxophonist Gladney, keyboardist and bandleader Ra…",
-      "content": [
-        "Carl Harrison Jr. explores the soundscapes of New Orleans in this oral history for Oxford American . He asks rapper Alfred Banks, saxophonist Gladney, keyboardist and bandleader Randy Weber, storyteller and Community Book Center matriarch Mama Jennifer Turner, and composer and pianist Courtney Bryan variations of a single question: “What did New Orleans teach you to hear?” Together, their responses form a beautiful cacophony of the sounds that have influenced and inspired them. Prepare yourself: Reading this piece will expand your definition of music in the best way possible.",
-        "We have gotten very good at naming New Orleans music. Jazz. Gospel. Bounce. Brass bands. We build festivals around it, write histories of it, sell versions of it to people looking for the sound of the city. But a city’s musical life is larger than its genres. It is what somebody’s mother played on Saturday morning, what an uncle put on at the cookout, the record an older cousin handed you at exactly the right age. Some music teaches us how to listen long before we know we are learning."
       ]
     },
     {
@@ -264,6 +384,20 @@
       ]
     },
     {
+      "id": "aHR0cHM6Ly9wdWJs",
+      "title": "Ólafur Brynjúlfsson’s Illustrations of the Icelandic Edda (1760)",
+      "author": "The Public Domain Review",
+      "source": "The Public Domain Review",
+      "category": "History & Art",
+      "url": "https://publicdomainreview.org/collection/olafur-brynjulfsson-edda",
+      "date": "2026-12-07T16:29:00.000Z",
+      "readTime": 1,
+      "excerpt": "Illustrations from the foundational text of Old Norse culture, containing a long exposition of the gods and their stories.",
+      "content": [
+        "Illustrations from the foundational text of Old Norse culture, containing a long exposition of the gods and their stories."
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly9kYWls",
       "title": "When Argentina Recruited Nazi Scientists",
       "author": "Matthew Wills",
@@ -299,20 +433,6 @@
       "excerpt": "Ordinary blades of grass are transformed into works of art in the patient and skilled hands of this Indigenous artist",
       "content": [
         "Ordinary blades of grass are transformed into works of art in the patient and skilled hands of this Indigenous artist"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9hZW9u",
-      "title": "Permission to belong",
-      "author": "Ambihai Akilan",
-      "source": "Aeon",
-      "category": "Essays",
-      "url": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
-      "date": "2026-12-07T11:00:00.000Z",
-      "readTime": 1,
-      "excerpt": "From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states. Who should get to decide?",
-      "content": [
-        "From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states. Who should get to decide?"
       ]
     },
     {
@@ -383,179 +503,6 @@
         "I recall that some years ago, when his agent complained that his books were pirated in print form and electronically, Elias jocosely declared that he was writing to make his voice heard and that writing for him, besides the enjoyment it gives, is a social and human responsibility, not a means for profit, otherwise he would have opted to become a falafel vendor.",
         "—Tarpley Hitt, online editor",
         "This piece has been updated to correct the publisher of Night on the Galactic Railroad ; it came out from Elsewhere Editions."
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9kYWls",
-      "title": "How to Evaluate Online Sources with Lateral Reading",
-      "author": "The Editors",
-      "source": "JSTOR Daily",
-      "category": "Culture",
-      "url": "https://daily.jstor.org/how-to-evaluate-online-sources-with-lateral-reading/",
-      "date": "2026-12-04T14:32:00.000Z",
-      "readTime": 3,
-      "excerpt": "It’s easier than ever to find information online across a multitude of platforms, but how do you know which sources to trust? If you’re conducting research and come across informat…",
-      "content": [
-        "It’s easier than ever to find information online across a multitude of platforms, but how do you know which sources to trust? If you’re conducting research and come across information from an unfamiliar source, it’s important to evaluate the credibility of both the source and the author. If you’re unfamiliar with the subject, you may also want to learn more about it to better understand the information and put it in context.",
-        "To evaluate the credibility of an online source, some might examine the source’s website by looking at the “About” section or checking the author’s bio. Staying on a source’s website to gather more information is called vertical reading, and does not always give you the whole picture. For example, a biased source might not openly acknowledge its biases or leanings, and it likely won’t tell you what information it’s leaving out.",
-        "An alternative is to use an evaluation strategy called lateral reading. Introduced by Sam Wineburg and Sarah McGrew in their 2017 study “ Lateral Reading: Reading Less and Learning More When Evaluating Digital Information ,” lateral reading is based on fact-checking and involves evaluating the credibility of a source by looking beyond the source itself.",
-        "At its core, lateral reading helps you evaluate a source by examining what others say about it.",
-        "When examining an unfamiliar source, open a new tab in your browser (laterally to the original tab) and search for the source’s title or author. This allows you to see what other sources have said about it.",
-        "Can you find independent sources that verify the legitimacy or trustworthiness of the original source? What do they say about the source’s accuracy or potential biases? Can you find information about the author’s credentials or other publications?",
-        "If there isn’t much information available about the original source or author, it’s wise to do more investigating. Look for potential criticisms as well as claims of legitimacy. Don’t look only for confirmation.",
-        "Reading laterally can be quicker than reading an entire article. As such, it’s a worthwhile investment of your time. Before committing to reading an article from an unfamiliar source, evaluate its credibility to determine whether it offers reliable information.",
-        "When you’re ready to dive deeper into a subject, you can explore scholarly research on JSTOR . Doing so can help you better understand the topic and place it in a broader context. You can also use JSTOR to investigate claims made in the original source and find other research by the author.",
-        "To locate relevant information on JSTOR, you can search using keywords drawn from the original source. For more information on how to do this, read “ How to Search JSTOR with Keywords .” You can also search JSTOR for specific authors, studies, or articles mentioned in the original source.",
-        "\" * \" indicates required fields",
-        "Get your fix of JSTOR Daily’s best stories in your inbox each Thursday.",
-        "When searching, remember to evaluate the information presented critically. Consider the publication, the author’s expertise, and the findings themselves. Consult the bibliography to understand where the information came from.",
-        "As more information circulates online, it’s important for researchers to look at sources with a critical eye. Practicing lateral reading helps you investigate and evaluate the credibility of the sources and authors you encounter. Using what you’ve learned to guide your searches on JSTOR can help you discover more scholarly sources and develop a deeper understanding of the subject you’re researching.",
-        "The post How to Evaluate Online Sources with Lateral Reading appeared first on JSTOR Daily ."
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9hZW9u",
-      "title": "When I vanished",
-      "author": "Webb Wright",
-      "source": "Aeon",
-      "category": "Essays",
-      "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
-      "date": "2026-12-04T11:00:00.000Z",
-      "readTime": 1,
-      "excerpt": "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed",
-      "content": [
-        "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Revealed: the failings that allowed paedophile nursery-worker Vincent Chan to abuse children | Sirin Kale",
-      "author": "Sirin Kale",
-      "source": "The Guardian Long Read",
-      "category": "Longform",
-      "url": "https://www.theguardian.com/news/ng-interactive/2026/dec/04/revealed-the-failings-that-allowed-paedophile-nursery-worker-vincent-chan-to-abuse-children",
-      "date": "2026-12-04T05:00:37.000Z",
-      "readTime": 1,
-      "excerpt": "Police say that Vincent Chan, who worked at a nursery in London, was one of the most significant child sexual abuse offenders in recent history. He could have been stopped many tim…",
-      "content": [
-        "Police say that Vincent Chan, who worked at a nursery in London, was one of the most significant child sexual abuse offenders in recent history. He could have been stopped many times. Why wasn’t he?",
-        "Warning: this article contains graphic descriptions of child sexual abuse",
-        "Looking back, the most shocking thing is how clear it was that something was wrong. No one could have known the extent of Vincent Chan’s crimes, but everyone agreed that there was something strange about him. He avoided eye contact and had an odd, furtive demeanour. He had a sardonic sense of humour, but his jokes came without punchlines. It was strange that he worked with children, since he evidently did not like children. In every interview about Chan, I wrote variations of the same phrase in my notebook. He was weird. A weird guy. Vince was weird.",
-        "Chan worked at Bright Horizons on Finchley Road, a nursery catering to families who lived in West Hampstead, an affluent suburb of north-west London. Chan started in 2017, having previously worked as a teaching assistant at a primary school in Finchley, a few miles to the north. He joined Bright Horizons as an art teacher, before becoming a full-time early-years practitioner."
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Alien menace or victim of xenophobia? The battle over Britain’s parakeets – podcast",
-      "author": "Written by David Wingrave and read by John Robins. Produced by Nicola Alexandrou. The executive producer was Ellie Bury",
-      "source": "The Guardian Long Read",
-      "category": "Longform",
-      "url": "https://www.theguardian.com/news/audio/2026/dec/04/alien-menace-or-victim-of-xenophobia-the-battle-over-britains-parakeets-podcast",
-      "date": "2026-12-04T05:00:36.000Z",
-      "readTime": 1,
-      "excerpt": "Established in UK cities for decades and much loved for their green plumage, the Himalayan birds have been recast as an ecological threat. But is the idea of invasive species itsel…",
-      "content": [
-        "Established in UK cities for decades and much loved for their green plumage, the Himalayan birds have been recast as an ecological threat. But is the idea of invasive species itself a problem?",
-        "By David Wingrave. Read by John Robins",
-        "Complete our survey: theguardian.com/podcastsurvey",
-        "Read the text version here",
-        "Support the Guardian today: theguardian.com/longreadpod"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9kYWls",
-      "title": "The Curious World of Winter Holidays",
-      "author": "The Editors",
-      "source": "JSTOR Daily",
-      "category": "Culture",
-      "url": "https://daily.jstor.org/editors-picks-winter-holidays/",
-      "date": "2026-12-03T14:45:00.000Z",
-      "readTime": 1,
-      "excerpt": "December means the winter holidays are upon us: Solstice, Hanukkah, Kwanzaa, St. Stephen’s Day, and New Year’s Eve, with all your favorite wintertime traditions. Celebrate with som…",
-      "content": [
-        "December means the winter holidays are upon us: Solstice, Hanukkah, Kwanzaa, St. Stephen’s Day, and New Year’s Eve, with all your favorite wintertime traditions. Celebrate with some seasonal scholarship below. All stories contain free links to the supporting academic research on JSTOR. Happy Holidays!",
-        "Editor’s Note: This story is updated periodically. It was last updated on December 3, 2026.",
-        "The post The Curious World of Winter Holidays appeared first on JSTOR Daily ."
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9kYWls",
-      "title": "Why American Schools Always Look Like Something Else",
-      "author": "The Editors",
-      "source": "JSTOR Daily",
-      "category": "Culture",
-      "url": "https://daily.jstor.org/why-american-schools-always-look-like-something-else/",
-      "date": "2026-12-02T14:55:00.000Z",
-      "readTime": 9,
-      "excerpt": "Most Americans spend a decade and change inside public schools—structures whose floorplans dictate their daily routines and whose rooms and corridors are often revisited in dreams …",
-      "content": [
-        "Most Americans spend a decade and change inside public schools—structures whose floorplans dictate their daily routines and whose rooms and corridors are often revisited in dreams long after graduation. But while the strength of these impressions is common across generations, the buildings that produce them are not. Instead, their designs have repeatedly reflected the institutions that shaped American life at the time, from the church to the factory to the office.",
-        "The University of Cincinnati’s collection of photographs and architectural drawings documents one city’s schoolhouses from the 1860s through the 1960s, offering a century-long record of one of American education’s most durable convictions: that a building, if designed correctly, could help produce citizens ready-made to serve the institutions it was built to resemble.",
-        "Echoing early American politics, public education was, in the beginning, a highly decentralized and often part-time affair . In the absence of any federal program or even consistent statewide standards, schools were frequently founded and staffed by local citizens with other principal professions, including clergymen and their spouses. Sometimes the buildings themselves did double duty , with schools serving as churches on Sundays, or houses of worship moonlighting as classrooms on weekdays.",
-        "Yet regardless of which purpose was primary—piety or pedagogy—the one-room schoolhouses that appeared across the still largely rural country in the nineteenth century looked remarkably alike, and remarkably churchlike. A single space served all ages, often beneath a bell tower that resembled nothing so much as a steeple. The form reflected the religious motives of the people who built them, and their wish for those inside to learn, in the Protestant spirit, to work hard and be rewarded both on earth and in heaven.",
-        "In the quickly growing cities of the mid-nineteenth century, different conditions produced different educational ideals—and a new kind of institution offered an architecture to serve them. New industries drew enormous populations in search of work, producing crowding and conflict among diverse and newly proximate groups. The sheer number of students, of disparate ages and abilities, made a one-room approach impossible. An alternative model was ready at hand and, by then, familiar to everyone: the factory.",
-        "Cincinnati’s own industrial ascent was fueled, in large part, by animals and alcohol. Founded in 1788 where the Ohio and Licking rivers meet, the city was well placed for growth: a flourishing meatpacking trade begat a booming byproducts industry by the 1840s , including Procter & Gamble, which got its start making lard-based candles and soap. An influx of German immigrants around the same time spurred a sizable brewing industry and fanned a skyrocketing population: between 1840 and 1890, the city grew from roughly 46,000 to nearly 300,000 inhabitants.",
-        "The schools built to hold Cincinnati’s children came to look like the places their parents worked. The First District School went up on Liberty Hill in 1868, two years after the Windisch-Muhlhauser Lion Brewery was completed a mile away, and the two buildings share the architectural vocabulary of the industrial city. When Fairview Elementary opened in 1888 with room for 750 pupils, it had been designed to echo a nearby firehouse—explicitly, in an effort to improve the appearance of the neighborhood and attract new residents. But on the inside, the likeness to the workplace was greater still, and more deliberate.",
-        "\" * \" indicates required fields",
-        "Get your fix of JSTOR Daily’s best stories in your inbox each Thursday.",
-        "Age-graded education had arrived in 1847 at the Quincy School in Boston, along with an architecture to support it . In place of one or two large rooms overseen by several teachers and holding every student at once, the building was divided into twelve classrooms of same-age pupils, each with a single teacher. It was the division of labor, applied to knowledge production. Reflecting on the innovation, the future United States Commissioner of Education W. T. Harris put the emphasis squarely on the building: “[The] architecture is by all means the most important item in the whole plan of organization.” The plan was standardized almost immediately and adopted by cities across the country—Cincinnati among them.",
-        "The industries that had drawn people into the cities were, by the turn of the twentieth century, being reorganized around new principles of scientific management—and public education followed. A new class of professional administrators emerged , headed by superintendents whose function mirrored that of factory supervisors: to ensure order, enforce standards, and maximize return on investment in the form of the efficient production of American adults. School planning and construction were centralized as well, into architecture departments in larger cities and through growing bodies of codes and standards. And in the swelling professional literature, the folksy “schoolhouse” gave way to a term better suited to an industrialized approach to learning.",
-        "The term “school plant”—referring to educational buildings, their environs, and their contents—first came into widespread use around 1900. Articles and entire journal issues soon followed, dedicated to the question of its ideal form, both physical and managerial. In a 1901 article in The Journal of Education, tellingly titled “The School as a Business Enterprise,” a superintendent from Massachusetts argues that citizens, by supporting public schools with their tax dollars, are making an investment on which they expect a return. “Besides the money value of the school ‘plant,’ and the amounts devoted to running expenses, there is the far more valuable investment of the time and energy of the children during the precious growing period,” he writes, before quoting the State Secretary of Education: “By as much as human minds and souls transcend in value the products of human hands, by so much does the need of the schools for competent supervision transcend the need of the factory.”",
-        "As innovations in production reshaped the factory, management science reshaped school design. The so-called Gary plan emerged in 1907 from the rapidly growing Indiana industrial city of the same name. Often referred to as the “work-study-play” plan, its primary innovation was to cycle students through the building—from academic classrooms to specialized spaces like gyms and auditoriums—so that no part was ever unused. Its origins in a city defined by its factories were not lost on the author of the 1912 article “The Elimination of Waste in Education,” who noted that because Gary was being built by people “familiar with the principles of scientific management in the steel industry,” its citizens were primed for the logical leap when “the educational engineer appeared and showed how it was possible to introduce similar principles &#8230; into the operation of the school plant,” the first of which “is to use all the plant all the available time.”",
-        "In the first decades of the twentieth century, as the United States enjoyed the financial fruits of its industrial efforts and fretted over political and economic rivals abroad, the public school was asked to do more, both physically and conceptually. The Gary plan’s broad curriculum called for specialized rooms and facilities, which required more space. Meanwhile, the ongoing dilemmas of urban congestion, immigration, and poverty called for a building that could elevate a population by its very presence, and instill the values held to be essential to being American.",
-        "Out of these demands came the monumental public high school , whose size, obvious cost, and ornate design were meant to invoke pride among students and community members alike and, like the libraries, city halls, and courthouses they resembled, to cultivate democratic values. Massive auditoriums supported activities outside the school day; recreational areas encouraged community building. These buildings were also deliberately designed to be competitive in an increasingly crowded marketplace of attention. As the school architect John Donovan wrote in 1921 , “One of the important functions of school architecture is to sell education to the public. This is accomplished by making attractive that side of education which the public sees most.”",
-        "Cincinnati erected several such monuments, some of which still stand. When it opened in 1919, Withrow High School was a “plant” indeed, consisting of nine buildings, including shops, conservatories, barns, a poultry house, and a 114-foot clock tower. Designed by Cincinnati architect Frederick W. Garber, it announced the purpose of both the building and the education offered inside through inscriptions carved into its exterior walls. “To reveal truth and beauty,” reads one, while another is longer, styled in Roman capital lettering, and concerned with the proper balance of industry and ideals: “ALL WHO WILL MAY ENTER AND FIND WITHIN THESE WALLS EQUAL AND VARIED OPPORTUNITY FOR A LIBERAL EDUCATION, BASED ALIKE UPON ART AND INDUSTRY, WITH BOOKS AND THINGS, WORK AND STUDY COMBINED.” Walnut Hills High School opened in 1931, also a creation of Garber. Perched on a hill, it offered a classically American campus: its portico and dome drew inspiration from Thomas Jefferson’s Monticello and the University of Virginia.",
-        "For all the money spent on them, the monumental schools aged badly. By the late 1940s, the civic vocabulary that had seemed so necessary—the classical references, the inscriptions, the imposing size—read to a new generation as cold, garish, and faintly authoritarian. The postwar approach was a reversal . Schools needed to be cheaply built, and quickly. The baby boom generation inherited a degraded building stock, repairs long deferred through Depression and war, and the suburbs they filled were so new that they had no schools at all. Prefabricated materials, steel framing, single-story plans, and the elimination of masonry and ornament all sped construction and lowered costs.",
-        "But the steel frame in particular brought other timely benefits. The 1957 launch of Sputnik by the Soviet Union set off what one senator termed a “cold war of classrooms,” and American educators and industries alike became fixated on stimulating innovation. In the corporate world, this was expressed in part by the open-plan office, whose desk clusters replaced rigid rows and closed doors in order to downplay hierarchy, foster collaboration, and encourage ingenuity. In schools, the steel frame allowed for large, open spaces and non-load-bearing walls that could be moved. The Educational Facilities Laboratories (EFL), a nonprofit funded by the Ford Foundation, described the benefit this way: “Old walls should not stifle new ideas &#8230; Fixed furnishings must not quash spontaneous inquiry.”",
-        "“Flexibility” became a buzzword, in education as in the economy it served. Folding partitions, stackable furniture, and movable cabinets let teachers rearrange classrooms to fit the day’s lessons, much as factories were learning to retool for whatever the market wanted next. But from the outside and in their ethos, the new school buildings resembled another emergent institution. David Tyack and Elisabeth Hansot characterize this generation of schoolhouse as “the quintessential educational expression of a postindustrial consumerist society,” whose “sprawling, one-story suburban complex &#8230; might as easily be a shopping center as a high school,” which “offers near endless choices,” and is “blurred in purpose, adapting to individual tastes but not articulating common values.”",
-        "In Cincinnati, the postwar approach took shape in work by the firm of Woodie Garber—son of Frederick, who designed Withrow and Walnut Hills. In the firm’s portfolio , the description of Swifton Elementary (completed in 1958) leads with economy—“Fourteen classrooms and three kindergartens were built for 14% less than the Board’s original budget for twelve classrooms and two kindergartens”—and then with a promise: “With no interior bearing walls, maximum flexibility is ensured.” Even hallways were sacrificed in the name of options—corridors were “combined with classrooms to achieve large open spaces” with low storage cabinets functioning as movable walls. In its writeup for Finneytown Public High School, which opened the same year, the firm notes “a great deal of flexibility for initial use and future adaptations,” with classrooms “arranged around open landscaped courts” and “an open atmosphere rarely found in schools.”",
-        "Indian Hill High School, opened in 1967, was stylistically bolder still, and its description was even more future-focused: “The Plan is flexible and allows for variation in the ultimate size, in keeping with unforeseeable school population factors.” Frederick Garber designed a school whose walls announced the ideals it was built to instill; his son designed schools whose walls could move to accommodate an open-ended future.",
-        "Indian Hill makes the distance visible. The 1967 campus is two miles from a still-standing one-room schoolhouse in the same village. The Washington Heights School, built in 1873, was in use for sixty-three years, even as other approaches to educational architecture shifted around it. Between the two buildings in Indian Hill lie a hundred years of changing beliefs about what sort of person a building should help shape—and a remarkably persistent faith in architecture&#8217;s power to influence the answer.",
-        "The post Why American Schools Always Look Like Something Else appeared first on JSTOR Daily ."
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "To God: Esther Yi’s Only Interview",
-      "author": "Emma R. Cohen",
-      "source": "The Paris Review",
-      "category": "Literature",
-      "url": "https://www.theparisreview.org/blog/2026/12/02/esther-yi-to-god-collection-fiction-interview/",
-      "date": "2026-12-02T13:00:46.000Z",
-      "readTime": 10,
-      "excerpt": "The first piece in To God , a new collection of fiction Esther Yi , offers an opening gambit. Titled “Author Biography (No Picture),” the piece is narrated by a writer whose room i…",
-      "content": [
-        "The first piece in To God , a new collection of fiction Esther Yi , offers an opening gambit. Titled “Author Biography (No Picture),” the piece is narrated by a writer whose room is dominated by a large mirror while she herself evades easy description. Nameless, mostly unknown by others, and grudgingly embodied yet free of hunger, this writer can at times appear to be a floating abstraction. At the same time, she is forcefully committed to specificity: she has “eradicated the phrase ‘as if”” from her life in order to take on the “responsibility to choose what [she] was and be it.”",
-        "Like Yi’s debut novel, Y/N , the figures in To God are preoccupied with the frictions of intimacy. In“No Right Hand ,” a left-handed woman takes over the life and writing of a friend who has lost her right hand; in “Lazarus City,” a woman presses her eyes against the empty sockets of a corpse in an attempt to perceive the interiority of a man she loved. For the narrator of “Author Biography (No Picture),” the act of writing traverses the poles of intimacy and alienation — from others as well as the self. As she says, “that’s how I write: I get a call from myself, and I ask for myself by name, and then I come to the phone—even though I’m always already there.”",
-        "Appropriately enough for a book that opens with an imageless portrait of a writer, Yi determined that only one interview would be conducted for To God ’s publication, and that it would take place via email. The resulting exchange (I can’t exactly call it a conversation) was marked by distance: weeks unfolded between my questions and Yi’s responses, our messages ferried to one another by Yi’s publicist. And yet, across these gaps, I nevertheless found myself engrossed by the “overpowering blood” of Yi’s personality.",
-        "What was the origin of To God ? When did you start writing this work and what impulses led you to it?",
-        "After finishing Y/N , I couldn’t really write. I did write here and there, out of habit and desperation (same thing), but I mostly waited around. After almost two years of that, I found myself in the fall of 2024 still writing a piece that I’d started some days prior without much expectation. I imagined a woman sitting alone in the dark of her apartment in the middle of an ugly city, then being irresistibly drawn onto the street, which leads her farther afield, but nowhere better. Naturally, I know what it’s like to be that woman.",
-        "I wrote this piece (which would become “Author Biography”), then wrote another one, et cetera. And in the meantime, I found myself revisiting a selection of older pieces of writing that I’d either shelved or never intended for publication. There was no grand plan, and momentum came with the mechanical act of writing—done daily, preferably for so long that I didn’t have to think about anything else.",
-        "This is usually the case with any work or decision of mine where I know something real is happening. I trusted my intuition when it said that I’d taken the first correct step, and without looking to my left or right, I let the completion of that step carry me to the next, and like that, months passed, and the work came into being.",
-        "Now that the book is complete, have you found that there’s anything that holds these pieces together? Do you find in them a shared concern, or an overarching shape?",
-        "Many of the details in the book come from my own life, as someone who spends most of her time alone, but likes to take walks and knows a lot of people in her particular neighborhood of Leipzig. I run into people out on the street all the time, I’ve been seeing the same faces and characters for years. There are a number of people I regularly exchange pleasantries with, and even receive hugs from, whose names I still don’t know.",
-        "In an interview around your first novel, you said that “all I learned from writing Y/N is how to write Y/N .” Did you wind up developing new writing methods for Y/N , or To God ?",
-        "I started filling up an A4 notebook by hand, my only real parameter being that I should leave no white space on the page. Sometimes I’d begin a sitting with a line or an image already in mind, but I rarely had a plan beyond that. I don’t remember “deciding” to write in this way—it had already happened by the time I realized I was doing it. I found it objectively strange that even as so much of the material I put on the page had its source in my “real life,” the atmosphere bore no obvious correspondence to that of my experiences or even of my conscious thoughts and fantasies. Once I became aware of this discrepancy, I felt I couldn’t live without it.",
-        "In its publicity material, To God is described as a collection of fiction, and you’re quoted as saying that you avoid publishing short stories . If the fictions in To God aren’t short stories, are there other categorical terms you might use to describe them?",
-        "I don’t call them anything in particular. I guess I see no point in categorizing my works. They’re all the same thing to me. The essential never changes, in my opinion, since I’m always writing as “me.” My work might look different from piece to piece, from book to book, but I view these variations as superficial and mostly an indicator of my mood at that particular moment in time. I have always felt that what counts in any piece of writing is the writer as a person, and whether they choose to appear in X novel or Y fragment or Z personal letter matters little to me, since I’ll read it all if I love the writer, whom I love, among other reasons, for the overpowering blood of their personality. I care only about the person.",
-        "This makes sense to me. At the same time, the constraining expectations of genre (in that case, fanfiction) seemed to be productive for you in Y/N . Is genre something you thought about at all in writing To God ?",
-        "I suppose that working within the clarifying frame of a genre helps the artist to deliver their chosen material and helps the audience, in turn, to absorb that material. Genre, then, seems to me a specific expression of a common need for a certain level of predictability in our encounter with a foreign mind. We want a person to meet our expectations, whether those expectations are negative or positive, and it goes the other way around, too, for we wish to make ourselves comprehensible to others.",
-        "I don’t view any of this as inherently bad. There’s little to live for aside from the chance to feel close to another human being. But I see no possibility of genuine connection if we expect other people to reinforce our laziest, most self-serving fantasies and if we disallow any departure from established “genres” of behavior, relationship, or storyline.",
-        "Fanfiction, as a genre so explicitly about the idealized other, is an extreme creature in this context—shameless in its desire to mold another person into what we wish them to be. That may be why fanfiction automatically denies itself the possibility of “artistic” respect, even though the average “serious novel” which bills itself as “literary” and thus as “universal” might do all the things that genre (understood conceptually) at its worst does, i.e., ideological reinforcement, but in a roundabout manner, under the guise of neutral “wisdom,” which I find way worse.",
-        "At least fanfiction is so open about its intentions that it’s quite literally a document of desperation and not, as the genre hopes, the fulfillment of a beautiful or perverse dream. Anything that’s so uptight as to create boundaries around what anyone should be like will break down under the right conditions (my one point of optimism). Wherever there is honesty, a genre will expose its own fragility.",
-        "To give a concrete example, I love Thomas Ligotti’s work not because he’s “a masterful horror writer” but because he is Thomas Ligotti. It’s Ligotti the person and his horror of the world that I want to experience, not horror in the abstract (can there even be such a thing?). The horror genre serves Ligotti, not the other way around. It’s actually in the moments when Ligotti slips past the standard boundaries of the genre and becomes, in my opinion, ridiculously cute—way cuter than the average “romance” writer could ever hope to be—that I sense him (and horror) most strongly.",
-        "Another example—it’s easy to think of K-pop idols as oppressed, overtrained cogs in a machine, but there will always be that rare individual who has “it” (whether as an artist or simply as a person) and an “it” that can never be fully obscured or capitalized upon by even the most revolting machinations of the company they work for. Fans operating in the dimension of real love are by extension the most observant: they know how to parse through all the bullshit, especially the bullshit of empty praise, to get at “it.”",
-        "Is “character” a relevant term for the figures in your work?",
-        "The way I approach my characters is fairly concrete. What do they spend their time doing? What’s their schedule like? What do they find important enough to do?",
-        "Many of the figures in this book are fervently devotional, but only some channel this impulse into theistic religion. Who, or what, is the “God” of this book’s title?",
-        "I had to attend church every Sunday for the first eighteen years of my life. I was a silent and sullen child, tearing everyone apart in my mind, young and old, for what I saw as their ridiculous playacting at moral purity. If everyone has an inner child, then mine is an asshole, and church was the breeding ground for that child’s predominant feelings—doubt, confusion, discomfort, nervous tension, self-imposed isolation, a big fat “no.” What I know now is that these feelings were my real spiritual education, so I actually have the church to thank in the end.",
-        "The questions that circulate through To God interrogate, among other things, the nature and accessibility of the human soul, the conditions required for love, and whether these have anything to do with closeness or intimate knowledge. Why use fiction to pursue these questions rather than forms like philosophy or theology?",
-        "When I was twenty-two, I was reading Kafka on a bus going downhill in Washington, D.C. (where I had an office job), when I suddenly realized that what I was reading had more to do with my life than my current life did. How was that possible? I couldn’t explain it to myself at the time. What I experienced was more emotional than intellectual, the shock of intimacy with a truly special human being, made possible by the room of fiction in which I encountered him, where he bypassed my usual barriers of logic and fear.",
-        "Not long after that, I’d leave the U.S. for Germany and start writing my own stuff. The more I wrote, the habits and roles that used to be so important to me, that made me feel like I knew who I was, dissolved and floated away, while I found activities like lying on my back and zoning out to be a truer reflection of my character. So, I don’t view literature as separate from philosophy. I wish to create my own values and live according to them. But it hasn’t been in the nature of these values to offer a clear way forward, much less come together in a closed system of thought, and I have no illusions about my capacity for being caught off guard, overwhelmed, and stupid.",
-        "At times in To God , souls seem to be material objects, things that can be seen and felt. What is a soul, for you?",
-        "I’ll have to free associate for this one. The other day I had to take a flight. I am scared of flying and despise every aspect of it, including the long lead-up at the airport. I can’t stand the crowds, all the hurrying and shoving and coughing. The sight of everyone hunched over their reheated foil troughs of processed gnocchi. I realize each time that most of life as it’s arranged outside of my apartment is disgusting, controlled, and unpleasant.",
-        "The other day while, waiting at the gate for my flight, I was in the middle of silently dreading being herded through the stalls like an animal when I saw a stranger across the way from the back, and for some reason, she seemed like a really good person. Then she turned around and revealed a face that I didn’t feel drawn to at all.",
-        "So there was no happy ending, but still, I thought about what it might be like to encounter a person I couldn’t have possibly imagined before, to sit and talk with this person in a way that feels right. Maybe even say nothing at all and have a nice time regardless. I knew that possibility was rooted in the concrete specificity that I’d (however inaccurately) detected in the stranger’s back. The mystical quality of this possibility did not redeem or overpower the whole stupid rest of the experience. It just sat there, right inside, as one of its essential features."
       ]
     }
   ]
