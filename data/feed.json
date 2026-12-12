@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-11T15:39:20.410Z",
+  "updatedAt": "2026-12-12T15:00:55.600Z",
   "count": 25,
   "items": [
+    {
+      "id": "aHR0cHM6Ly9sb25n",
+      "title": "What are OnlyFans Creators Really Selling?",
+      "author": "Carolyn Wells",
+      "source": "Longreads",
+      "category": "Longform",
+      "url": "https://longreads.com/2026/12/11/what-are-onlyfans-creators-really-selling/",
+      "date": "2026-12-11T17:07:13.000Z",
+      "readTime": 1,
+      "excerpt": "Much has been written about OnlyFans, but Hannah Wohl&#8217;s piece is particularly well reported, drawing on five years of ethnographic research with OnlyFans creators in Los Ange…",
+      "content": [
+        "Much has been written about OnlyFans, but Hannah Wohl&#8217;s piece is particularly well reported, drawing on five years of ethnographic research with OnlyFans creators in Los Angeles. She opens with Siri Dahl, an OnlyFans creator wrestling with how much of her sex life with her partner, Coco, she wants to share. From there, Wohl broadens out to explore the economics of the platform before turning to the impact of AI on creators. This is a nuanced piece, effectively exploring the very human intricacies of this world.",
+        "To attract new subscribers, creators build audiences on other social media platforms, such as Instagram, and then funnel those followers to their OnlyFans accounts. For creators without an existing fanbase, performing something extreme might seem a good fast track to name recognition. But these accounts often prove to be “churn and burn”, fading into obscurity once the creator reaches peak sexual explicitness and the content becomes repetitive. Retaining subscribers requires something more durable: a persona to which fans can become attached."
+      ]
+    },
     {
       "id": "aHR0cHM6Ly9kYWls",
       "title": "How Spy Satellites Helped Prevent Nuclear War",
@@ -202,22 +217,6 @@
         "Once upon a time, people criticized Wikipedia for lacking the rigor of a conventional encyclopedia; now, the massive project is coming under sustained fire from critics who claim bias. From internal meta-editing dustups over Gaza to right-wing assaults on the site&#8217;s reputation, Claire Wilmot digs into how Wikipedia navigates its responsibility to the truth—and how would-be alternatives trip over their own ideologies. A fascinating read (which will probably have a Wikipedia page of its own by the time you read this).",
         "But the advent of AI has changed how Wikipedia’s critics think about its role in the information space. AI companies are opaque about their training data, but a legal complaint filed by The New York Times against OpenAI for copyright infringement showed that Wikipedia was among the top two websites in a 2019 Common Crawl dataset of the kind used to train GPT-3. Subsequent analyses have found that Wikipedia continues to be a prominent source of LLM training data, so much so that the Wikimedia Foundation now sells paid access to its data to AI companies, partly to offset server strain from data scraping. Experts say Wikipedia is a sought-after source of training data because of its open licensing and because developers consider its pages high quality.",
         "Wikipedia’s role in LLMs worries many on the American right. In an interview with Sanger last December, Tucker Carlson argued that what is on Wikipedia now affects everyone on the planet. “Few things matter more than this from my perspective,” Carlson said, “how we understand ourselves and the world around us, that’s like, the central human task … and Wikipedia controls that more than any other force.”"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9sb25n",
-      "title": "The Veterinary Hospital That Fights Wildlife Crime",
-      "author": "Seyward Darby",
-      "source": "Longreads",
-      "category": "Longform",
-      "url": "https://longreads.com/2026/12/10/the-veterinary-hospital-that-fights-wildlife-crime/",
-      "date": "2026-12-10T13:00:00.000Z",
-      "readTime": 1,
-      "excerpt": "Recognizing that most of their patients were victims of wildlife trafficking, the staff of a veterinary hospital in South Africa decided that caring for animals “nobody gives a shi…",
-      "content": [
-        "Recognizing that most of their patients were victims of wildlife trafficking, the staff of a veterinary hospital in South Africa decided that caring for animals “nobody gives a shit about” meant catching the perpetrators. They started going undercover to build cases, then chasing down law enforcement until exploited creatures got their day in court. And it all started with some snakes:",
-        "All three snakes—named Eric Clapton, Janis Joplin, and John Cleese by staff—recovered and were released into their native habitat. The satisfaction of not only seeing the snakes return to full health but also seeing the perpetrator convicted was addictive, Lourens says. Being able to stand up for animals seemed to her like a “little superpower”—a way to treat the root cause of the suffering she witnessed at work instead of just its symptoms. She looks back on the snake case as her “gateway drug.” It wasn’t long before Willson approached her again, this time about a tortoise case. They won that one, too.",
-        "“It went on from there,” says Lourens. “We did chameleons, we did owls, with pangolins in between.&#8221;"
       ]
     },
     {
